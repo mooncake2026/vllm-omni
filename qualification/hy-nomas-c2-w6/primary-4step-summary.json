@@ -1,0 +1,87 @@
+{
+  "production_commit": "b7f1c494454eefbb6168e4de3a9417067bef25bb",
+  "model_snapshot": "a1ae04d11ae4ea176d1f76de634c115944f9882d",
+  "scenes": 12,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "steps": 4,
+  "verified_originals": 180,
+  "matched_turns": 1080,
+  "motion_boundary_screen": {
+    "eligible_boundaries": 174,
+    "flags_by_mode": {
+      "full": 67,
+      "recent": 67,
+      "uniform": 75,
+      "recent_mix_uniform": 61,
+      "temporal_context": 54
+    },
+    "candidate_flag_and_both_controls_unflagged": {
+      "uniform": 11,
+      "recent_mix_uniform": 3,
+      "temporal_context": 3
+    }
+  },
+  "largest_candidate_excess": {
+    "4step-uniform": {
+      "cell": "potter-seed2026-4step",
+      "scene": "potter",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 22.597,
+        "recent": 17.434,
+        "uniform": 40.218
+      },
+      "excess_above_both": 17.621,
+      "p95_by_mode": {
+        "full": 17.026,
+        "recent": 18.125,
+        "uniform": 17.384,
+        "recent_mix_uniform": 17.07,
+        "temporal_context": 17.249
+      }
+    },
+    "4step-recent_mix_uniform": {
+      "cell": "puppet-seed123-4step",
+      "scene": "puppet",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 2.677,
+        "recent": 4.3,
+        "recent_mix_uniform": 29.751
+      },
+      "excess_above_both": 25.451,
+      "p95_by_mode": {
+        "full": 22.401,
+        "recent": 24.947,
+        "uniform": 18.887,
+        "recent_mix_uniform": 18.924,
+        "temporal_context": 19.205
+      }
+    },
+    "4step-temporal_context": {
+      "cell": "canal-seed42-4step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 12.699,
+        "recent": 25.431,
+        "temporal_context": 45.882
+      },
+      "excess_above_both": 20.45,
+      "p95_by_mode": {
+        "full": 22.892,
+        "recent": 25.067,
+        "uniform": 24.062,
+        "recent_mix_uniform": 23.975,
+        "temporal_context": 25.341
+      }
+    }
+  }
+}
