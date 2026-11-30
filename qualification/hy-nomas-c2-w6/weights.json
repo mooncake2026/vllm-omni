@@ -1,0 +1,15 @@
+{
+  "snapshot": "a1ae04d11ae4ea176d1f76de634c115944f9882d",
+  "weights": {
+    "decoder/diffusion_pytorch_model-00001-of-00003.safetensors": "7595dcae296f7eeccbc40b3f17afe33c1548a3eecf17abf9169a7e4f2424d139",
+    "decoder/diffusion_pytorch_model-00002-of-00003.safetensors": "722d0965a8a48b4776c14ed1d7357414fee6b4fc6d204abcbdd68feff65f0d59",
+    "decoder/diffusion_pytorch_model-00003-of-00003.safetensors": "9f1dc5fa2650c75b72d3eab438f8ba9615102efa733144917a582968a114d538",
+    "text_encoder/model-00001-of-00003.safetensors": "a1b9f95e60d6844963933dc20c11cf712d902441ef50d0926e5f2b3521a2f01d",
+    "text_encoder/model-00002-of-00003.safetensors": "ab32a0fe73edfa4af4eb0c7f17633c44704335d80755f9230200cf16fea42b7e",
+    "text_encoder/model-00003-of-00003.safetensors": "fe26b2e0da51f3c6522b46056b26603f0642f866a60eacec09ebe66a025cb7ee",
+    "transformer/diffusion_pytorch_model-00001-of-00004.safetensors": "b109bf3240ef8fa088eab3813d6e98eb212a1ebad0f06b8d36de8eb43503ab09",
+    "transformer/diffusion_pytorch_model-00002-of-00004.safetensors": "edeb663a36bfddbde7fe22263451eb3b30ff4e25592ca904dd093cad64c9bc7e",
+    "transformer/diffusion_pytorch_model-00003-of-00004.safetensors": "0f377f38ac248af3ef8746772f362ac42dcab53f2a042b5f214f9e117e5e19d3",
+    "transformer/diffusion_pytorch_model-00004-of-00004.safetensors": "39c74206647a3f2e16c95ef3281aefff0d612c2fe13edceffa7fc0c4a9fc4143"
+  }
+}

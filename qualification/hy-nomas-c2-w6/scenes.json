@@ -1,0 +1,62 @@
+{
+  "bridge": {
+    "cues": ["railing and deck geometry", "paint and timber colors", "bridge position relative to the river bend and boulder"],
+    "prompts": ["From the riverbank a low wooden footbridge crosses a bend. It has red rails and a triangular brace, beside a pale boulder on the left.", "The camera turns away from the river into dense trees.", "Tree trunks fill the view. Only the forest path is visible.", "The lens lingers on ferns inside the forest.", "The camera turns back towards the original river crossing.", "The river crossing stays in view as the camera settles."],
+    "camera": [null, "pan_right", "forward", null, "pan_left", null]
+  },
+  "cyclist": {
+    "cues": ["face and hair", "jacket and bicycle colors", "bicycle-frame shape"],
+    "prompts": ["A curly-haired cyclist in a yellow jacket waits beside a green step-through bicycle at a fountain.", "The camera pans away toward the cafe.", "Coffee cups fill the view.", "Inside the cafe a waiter arranges saucers.", "The camera pans back to the person by the fountain.", "A close view of the rider and bicycle."],
+    "camera": [null, "pan_right", "forward", null, "pan_left", null]
+  },
+  "potter": {
+    "cues": ["potter's face", "head scarf and apron", "unfinished pot shape"],
+    "prompts": ["A potter with round glasses and a blue head scarf shapes a wide fluted bowl.", "The camera turns toward the kiln.", "Orange fire fills the kiln opening.", "Flames recede behind the kiln door.", "Return to the original workbench.", "The potter continues shaping the clay."],
+    "camera": [null, "pan_left", "forward", null, "pan_right", null]
+  },
+  "market": {
+    "cues": ["striped awning pattern", "stall position beside the arch", "crates of oranges"],
+    "prompts": ["A green striped awning shades oranges in wooden crates to the right of a white arch.", "Walk away from the stall into a lane.", "A cobbled lane is framed by blank walls.", "The camera turns at the end of the lane.", "Look back toward the market stall.", "Hold on the stall beside the arch."],
+    "camera": [null, "forward", "forward", "pan_left", "pan_left", null]
+  },
+  "lighthouse": {
+    "cues": ["tower bands and roof", "tower position on headland", "shoreline shape"],
+    "prompts": ["A round red-roofed lighthouse with two black bands stands on the left edge of a rocky headland.", "The view swings out to sea.", "Only rolling waves and distant clouds are visible.", "The camera follows a wave over open water.", "Swing back to the headland.", "Hold the coastline in view."],
+    "camera": [null, "pan_right", null, "truck_right", "pan_left", null]
+  },
+  "platform": {
+    "cues": ["clock face and frame", "bench color", "clock position relative to bench"],
+    "prompts": ["A square brass station clock hangs above a blue bench on an empty platform.", "A train passes and blocks the platform.", "Dark passenger windows slide across the view.", "The last carriage is passing.", "The train clears the platform.", "The camera settles on the empty platform again."],
+    "camera": [null, null, "truck_right", null, "pan_left", null]
+  },
+  "doorway": {
+    "cues": ["door shape and color", "handle side", "threshold and step geometry"],
+    "prompts": ["A tall blue arched door with a brass handle on the left opens above two stone steps.", "Pass through the door into a warm corridor.", "Only framed pictures along the corridor are visible.", "The camera looks up at a skylight.", "Turn back toward the entrance.", "View the doorway and steps from the original side."],
+    "camera": [null, "forward", "forward", "tilt_up", "pan_right", null]
+  },
+  "sculpture": {
+    "cues": ["number and shape of loops", "plinth material", "object position relative to window"],
+    "prompts": ["A bronze sculpture of interlocked rings sits on a black plinth beside a tall window.", "Pan continuously across the adjacent gallery wall.", "Three white wall panels pass in succession.", "The camera slows at the opposite wall.", "Reverse the pan back to the sculpture.", "Finish the pan at the original window."],
+    "camera": [null, "pan_right", "pan_right", "pan_right", "pan_left", "pan_left"]
+  },
+  "runner": {
+    "cues": ["runner's clothing and identity", "lane markings", "continuity of stride across turn boundaries"],
+    "prompts": ["A sprinter in a violet vest and white headband runs in the inside lane.", "Track the sprinter as the athlete passes a pillar.", "A row of concrete pillars obscures the track.", "The view follows the empty lane along the pillars.", "The sprinter emerges into view.", "Track the runner's stride around the bend."],
+    "camera": ["truck_right", "truck_right", "truck_right", "truck_right", "truck_right", "truck_right"]
+  },
+  "workshop": {
+    "cues": ["biplane wing arrangement", "model paint pattern", "table surface and orientation"],
+    "prompts": ["A blue and cream model biplane sits diagonally on a scarred worktable.", "Cut to an outdoor street.", "A tram passes through a busy crossing.", "Pedestrians cross the street.", "Cut back to the worktable in the workshop.", "Hold on the model aircraft."],
+    "camera": [null, null, "pan_left", null, null, "forward"]
+  },
+  "puppet": {
+    "cues": ["puppet silhouette", "costume and color palette", "paper-cut visual style"],
+    "prompts": ["In a paper-cut stage play a fox puppet in a blue waistcoat stands by a red curtain.", "The curtain closes and the light shifts.", "Behind the stage, paper clouds float over a cutout moon.", "The moon moves offstage.", "The curtain opens on the original puppet.", "The puppet bows in the stage light."],
+    "camera": [null, "pan_left", null, "pan_right", null, null]
+  },
+  "canal": {
+    "cues": ["boat and canopy shape", "mooring side", "timing of turns and continuous camera motion"],
+    "prompts": ["A narrow green canal boat with a yellow canopy is moored on the right of a stone stairway.", "Move along the towpath.", "The path curves past reeds.", "Look up from the reeds to the skyline.", "Turn back toward the mooring.", "Look down at the boat by the stairway."],
+    "camera": [null, "forward", "forward", "tilt_up", "pan_left", "tilt_down"]
+  }
+}
