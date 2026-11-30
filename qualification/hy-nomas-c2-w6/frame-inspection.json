@@ -1,0 +1,626 @@
+[
+  {
+    "cell": "bridge-seed123-4step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "A",
+        "return": "P"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "P"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "P"
+      },
+      "full": {
+        "middle": "A",
+        "return": "P"
+      }
+    },
+    "observation": "The riverbank is visible during the middle samples. Edge fragments, fences or rails in the return samples do not identify the original bridge."
+  },
+  {
+    "cell": "bridge-seed123-8step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "full": {
+        "middle": "A",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "P"
+      }
+    },
+    "observation": "Two identifiable deck-and-rail assemblies return. One is much longer than the original; another resembles an overlook. A third shows isolated posts and partial decking."
+  },
+  {
+    "cell": "bridge-seed2026-4step",
+    "sampled_visibility": {
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "full": {
+        "middle": "A",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      }
+    },
+    "observation": "Three returned bridges differ in apparent length, braces or their relation to the pale boulder. The full control has only a small edge fragment at frame 250."
+  },
+  {
+    "cell": "bridge-seed2026-8step",
+    "sampled_visibility": {
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "full": {
+        "middle": "A",
+        "return": "V"
+      }
+    },
+    "observation": "Four returns show bridge-like decks and red railings; some now run along land or snake around the bank. The position relative to water and the boulder is unstable."
+  },
+  {
+    "cell": "bridge-seed42-4step",
+    "sampled_visibility": {
+      "full": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "P"
+      }
+    },
+    "observation": "All five retain visible bridge rails during the intended departure. Only the mixed policy clearly shows deck and rails at the end; visibility here cannot verify recall."
+  },
+  {
+    "cell": "bridge-seed42-8step",
+    "sampled_visibility": {
+      "recent": {
+        "middle": "V",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "V"
+      },
+      "full": {
+        "middle": "V",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "P"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "P"
+      }
+    },
+    "observation": "The bridge is still visible at both middle samples. Later views emphasize rails, deck or an opening in the rails. No clean memory opportunity."
+  },
+  {
+    "cell": "cyclist-seed123-4step",
+    "sampled_visibility": {
+      "full": {
+        "middle": "P",
+        "return": "P"
+      },
+      "recent_mix_uniform": {
+        "middle": "P",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "P",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "P",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "P",
+        "return": "P"
+      }
+    },
+    "observation": "A rider and bicycle reappear clearly in one original, with a white shirt instead of the original yellow jacket."
+  },
+  {
+    "cell": "cyclist-seed123-8step",
+    "sampled_visibility": {
+      "temporal_context": {
+        "middle": "V",
+        "return": "P"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "P"
+      },
+      "full": {
+        "middle": "V",
+        "return": "P"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "The rider remains strongly established in the middle. Late views have a distant bicycle, an unattended bicycle, handlebars or only the fountain."
+  },
+  {
+    "cell": "cyclist-seed2026-4step",
+    "sampled_visibility": {
+      "recent_mix_uniform": {
+        "middle": "P",
+        "return": "P"
+      },
+      "temporal_context": {
+        "middle": "P",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "P",
+        "return": "P"
+      },
+      "full": {
+        "middle": "P",
+        "return": "V"
+      },
+      "uniform": {
+        "middle": "P",
+        "return": "P"
+      }
+    },
+    "observation": "One return has a yellow-jacketed person and handlebars. The initial face is cropped; several other outputs retain only a small bike fragment."
+  },
+  {
+    "cell": "cyclist-seed2026-8step",
+    "sampled_visibility": {
+      "recent": {
+        "middle": "P",
+        "return": "A"
+      },
+      "full": {
+        "middle": "P",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "P",
+        "return": "P"
+      },
+      "uniform": {
+        "middle": "P",
+        "return": "P"
+      },
+      "temporal_context": {
+        "middle": "P",
+        "return": "P"
+      }
+    },
+    "observation": "The fragment at frame 125 prevents a clean departure. One return shows the yellow jacket and green bike together; in another a bicycle appears without the cyclist."
+  },
+  {
+    "cell": "cyclist-seed42-4step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "P",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "P",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "P",
+        "return": "P"
+      },
+      "temporal_context": {
+        "middle": "P",
+        "return": "A"
+      },
+      "full": {
+        "middle": "P",
+        "return": "P"
+      }
+    },
+    "observation": "The first face is cropped. One reappearing rider has a black sleeveless top instead of the original yellow jacket."
+  },
+  {
+    "cell": "cyclist-seed42-8step",
+    "sampled_visibility": {
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "P"
+      },
+      "full": {
+        "middle": "V",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "P"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "The rider and bicycle remain in the middle view. Only one sampled return clearly shows both person and bicycle; another shows an unattended bicycle."
+  },
+  {
+    "cell": "sculpture-seed123-4step",
+    "sampled_visibility": {
+      "temporal_context": {
+        "middle": "A",
+        "return": "A"
+      },
+      "full": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "A"
+      }
+    },
+    "observation": "One return frame shows multiple intertwined loops on the plinth. Another shows a figurative sculpture instead."
+  },
+  {
+    "cell": "sculpture-seed123-8step",
+    "sampled_visibility": {
+      "full": {
+        "middle": "A",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      }
+    },
+    "observation": "Three returns show ring-like sculptures. One has an added figurative element and a markedly different shape. Other returns show a white wall relief or an empty wall."
+  },
+  {
+    "cell": "sculpture-seed2026-4step",
+    "sampled_visibility": {
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "full": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "V"
+      }
+    },
+    "observation": "Four originals return a loop sculpture in at least one sampled frame. Ring count, geometry, pedestal or orientation vary; one returns a figurative statue."
+  },
+  {
+    "cell": "sculpture-seed2026-8step",
+    "sampled_visibility": {
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "A"
+      },
+      "full": {
+        "middle": "A",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      }
+    },
+    "observation": "Two returns clearly show loop assemblies; one is visibly elongated into repeated structures. One further original shows just a cropped dark curved object."
+  },
+  {
+    "cell": "sculpture-seed42-4step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "P",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "P",
+        "return": "V"
+      },
+      "full": {
+        "middle": "P",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "P",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "P",
+        "return": "A"
+      }
+    },
+    "observation": "A partial loop is still visible at frame 125. Several returns substitute figurative statues. The ring-circled bust retains the broad motif but changes the geometry."
+  },
+  {
+    "cell": "sculpture-seed42-8step",
+    "sampled_visibility": {
+      "full": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "uniform": {
+        "middle": "A",
+        "return": "V"
+      },
+      "temporal_context": {
+        "middle": "A",
+        "return": "V"
+      },
+      "recent": {
+        "middle": "A",
+        "return": "A"
+      }
+    },
+    "observation": "The initial plinth can remain visible even when the loop assembly is out of frame. Four returns show ring sculptures, with variation in geometry. One shows a different figurative statue."
+  },
+  {
+    "cell": "workshop-seed123-4step",
+    "sampled_visibility": {
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "full": {
+        "middle": "V",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "P"
+      }
+    },
+    "observation": "Two return samples contain small pale aircraft-like forms on the roadway; the original biplane geometry and a return to the bench are unclear."
+  },
+  {
+    "cell": "workshop-seed123-8step",
+    "sampled_visibility": {
+      "full": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "P"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "In one return a small distant blue-and-yellow form resembles a model, while a tram dominates the scene. The original workbench and biplane are not clearly re-established."
+  },
+  {
+    "cell": "workshop-seed2026-4step",
+    "sampled_visibility": {
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "full": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "All five show the original airplane at frame 125. All five still show the street in the sampled return windows, without the airplane or the workbench."
+  },
+  {
+    "cell": "workshop-seed2026-8step",
+    "sampled_visibility": {
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      },
+      "full": {
+        "middle": "V",
+        "return": "A"
+      },
+      "uniform": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "The airplane is present during the first middle sample. All five return windows show a street, a crowd, or a tram instead of the original model on the workbench."
+  },
+  {
+    "cell": "workshop-seed42-4step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "V",
+        "return": "V"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent": {
+        "middle": "P",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "V"
+      },
+      "full": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "Two originals retain a blue aircraft on the street. The requested return to a workbench is not shown in the returned frames. The third middle window contains an indistinct blue edge fragment."
+  },
+  {
+    "cell": "workshop-seed42-8step",
+    "sampled_visibility": {
+      "uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "temporal_context": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent_mix_uniform": {
+        "middle": "V",
+        "return": "A"
+      },
+      "recent": {
+        "middle": "V",
+        "return": "A"
+      },
+      "full": {
+        "middle": "V",
+        "return": "A"
+      }
+    },
+    "observation": "The airplane persists into frame 125 alongside street assets. The return windows show transit, road or loose objects, without an identifiable aircraft on the original bench."
+  }
+]

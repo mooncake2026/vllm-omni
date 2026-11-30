@@ -1,0 +1,4118 @@
+{
+  "4step-uniform": [
+    {
+      "cell": "potter-seed2026-4step",
+      "scene": "potter",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 22.597,
+        "recent": 17.434,
+        "uniform": 40.218
+      },
+      "excess_above_both": 17.621,
+      "p95_by_mode": {
+        "full": 17.026,
+        "recent": 18.125,
+        "uniform": 17.384,
+        "recent_mix_uniform": 17.07,
+        "temporal_context": 17.249
+      }
+    },
+    {
+      "cell": "canal-seed2026-4step",
+      "scene": "canal",
+      "frame": 228,
+      "seconds": 9.5,
+      "rgb_mae": {
+        "full": 7.849,
+        "recent": 11.08,
+        "uniform": 26.249
+      },
+      "excess_above_both": 15.169,
+      "p95_by_mode": {
+        "full": 24.053,
+        "recent": 27.424,
+        "uniform": 24.766,
+        "recent_mix_uniform": 22.791,
+        "temporal_context": 30.817
+      }
+    },
+    {
+      "cell": "canal-seed123-4step",
+      "scene": "canal",
+      "frame": 172,
+      "seconds": 7.167,
+      "rgb_mae": {
+        "full": 14.03,
+        "recent": 13.522,
+        "uniform": 29.139
+      },
+      "excess_above_both": 15.109,
+      "p95_by_mode": {
+        "full": 31.75,
+        "recent": 29.516,
+        "uniform": 36.031,
+        "recent_mix_uniform": 37.497,
+        "temporal_context": 35.53
+      }
+    },
+    {
+      "cell": "workshop-seed2026-4step",
+      "scene": "workshop",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 31.204,
+        "recent": 27.814,
+        "uniform": 45.557
+      },
+      "excess_above_both": 14.353,
+      "p95_by_mode": {
+        "full": 20.908,
+        "recent": 24.086,
+        "uniform": 24.568,
+        "recent_mix_uniform": 24.166,
+        "temporal_context": 20.935
+      }
+    },
+    {
+      "cell": "potter-seed42-4step",
+      "scene": "potter",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 16.721,
+        "recent": 17.778,
+        "uniform": 31.783
+      },
+      "excess_above_both": 14.005,
+      "p95_by_mode": {
+        "full": 17.199,
+        "recent": 15.869,
+        "uniform": 17.514,
+        "recent_mix_uniform": 17.513,
+        "temporal_context": 18.004
+      }
+    },
+    {
+      "cell": "canal-seed42-4step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 12.699,
+        "recent": 25.431,
+        "uniform": 39.369
+      },
+      "excess_above_both": 13.937,
+      "p95_by_mode": {
+        "full": 22.892,
+        "recent": 25.067,
+        "uniform": 24.062,
+        "recent_mix_uniform": 23.975,
+        "temporal_context": 25.341
+      }
+    },
+    {
+      "cell": "doorway-seed2026-4step",
+      "scene": "doorway",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 20.394,
+        "recent": 12.327,
+        "uniform": 33.369
+      },
+      "excess_above_both": 12.974,
+      "p95_by_mode": {
+        "full": 18.019,
+        "recent": 10.716,
+        "uniform": 17.564,
+        "recent_mix_uniform": 17.967,
+        "temporal_context": 14.888
+      }
+    },
+    {
+      "cell": "runner-seed2026-4step",
+      "scene": "runner",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 15.603,
+        "recent": 22.879,
+        "uniform": 34.989
+      },
+      "excess_above_both": 12.11,
+      "p95_by_mode": {
+        "full": 12.801,
+        "recent": 15.423,
+        "uniform": 17.724,
+        "recent_mix_uniform": 10.512,
+        "temporal_context": 12.53
+      }
+    },
+    {
+      "cell": "bridge-seed2026-4step",
+      "scene": "bridge",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 28.849,
+        "recent": 17.275,
+        "uniform": 40.875
+      },
+      "excess_above_both": 12.025,
+      "p95_by_mode": {
+        "full": 24.325,
+        "recent": 25.315,
+        "uniform": 24.335,
+        "recent_mix_uniform": 24.21,
+        "temporal_context": 24.9
+      }
+    },
+    {
+      "cell": "doorway-seed123-4step",
+      "scene": "doorway",
+      "frame": 286,
+      "seconds": 11.917,
+      "rgb_mae": {
+        "full": 13.323,
+        "recent": 13.715,
+        "uniform": 22.686
+      },
+      "excess_above_both": 8.97,
+      "p95_by_mode": {
+        "full": 22.449,
+        "recent": 24.885,
+        "uniform": 23.405,
+        "recent_mix_uniform": 21.497,
+        "temporal_context": 20.724
+      }
+    },
+    {
+      "cell": "market-seed42-4step",
+      "scene": "market",
+      "frame": 155,
+      "seconds": 6.458,
+      "rgb_mae": {
+        "full": 19.019,
+        "recent": 15.702,
+        "uniform": 27.656
+      },
+      "excess_above_both": 8.637,
+      "p95_by_mode": {
+        "full": 26.4,
+        "recent": 30.761,
+        "uniform": 25.675,
+        "recent_mix_uniform": 28.218,
+        "temporal_context": 28.332
+      }
+    },
+    {
+      "cell": "sculpture-seed123-4step",
+      "scene": "sculpture",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 17.803,
+        "recent": 15.132,
+        "uniform": 26.286
+      },
+      "excess_above_both": 8.483,
+      "p95_by_mode": {
+        "full": 27.764,
+        "recent": 27.789,
+        "uniform": 29.676,
+        "recent_mix_uniform": 27.412,
+        "temporal_context": 27.269
+      }
+    },
+    {
+      "cell": "bridge-seed123-4step",
+      "scene": "bridge",
+      "frame": 164,
+      "seconds": 6.833,
+      "rgb_mae": {
+        "full": 17.907,
+        "recent": 13.411,
+        "uniform": 25.844
+      },
+      "excess_above_both": 7.937,
+      "p95_by_mode": {
+        "full": 36.447,
+        "recent": 30.927,
+        "uniform": 26.745,
+        "recent_mix_uniform": 26.769,
+        "temporal_context": 33.046
+      }
+    },
+    {
+      "cell": "cyclist-seed42-4step",
+      "scene": "cyclist",
+      "frame": 147,
+      "seconds": 6.125,
+      "rgb_mae": {
+        "full": 24.277,
+        "recent": 23.245,
+        "uniform": 31.942
+      },
+      "excess_above_both": 7.665,
+      "p95_by_mode": {
+        "full": 35.633,
+        "recent": 32.225,
+        "uniform": 31.252,
+        "recent_mix_uniform": 30.777,
+        "temporal_context": 26.637
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-4step",
+      "scene": "cyclist",
+      "frame": 290,
+      "seconds": 12.083,
+      "rgb_mae": {
+        "full": 8.792,
+        "recent": 13.865,
+        "uniform": 20.759
+      },
+      "excess_above_both": 6.894,
+      "p95_by_mode": {
+        "full": 21.423,
+        "recent": 27.83,
+        "uniform": 24.184,
+        "recent_mix_uniform": 25.272,
+        "temporal_context": 26.711
+      }
+    },
+    {
+      "cell": "potter-seed123-4step",
+      "scene": "potter",
+      "frame": 249,
+      "seconds": 10.375,
+      "rgb_mae": {
+        "full": 6.081,
+        "recent": 6.195,
+        "uniform": 12.88
+      },
+      "excess_above_both": 6.684,
+      "p95_by_mode": {
+        "full": 14.372,
+        "recent": 14.035,
+        "uniform": 14.694,
+        "recent_mix_uniform": 15.189,
+        "temporal_context": 14.377
+      }
+    },
+    {
+      "cell": "platform-seed42-4step",
+      "scene": "platform",
+      "frame": 272,
+      "seconds": 11.333,
+      "rgb_mae": {
+        "full": 7.991,
+        "recent": 10.932,
+        "uniform": 17.368
+      },
+      "excess_above_both": 6.436,
+      "p95_by_mode": {
+        "full": 15.309,
+        "recent": 20.643,
+        "uniform": 17.478,
+        "recent_mix_uniform": 19.409,
+        "temporal_context": 15.425
+      }
+    },
+    {
+      "cell": "puppet-seed123-4step",
+      "scene": "puppet",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 2.677,
+        "recent": 4.3,
+        "uniform": 10.729
+      },
+      "excess_above_both": 6.429,
+      "p95_by_mode": {
+        "full": 22.401,
+        "recent": 24.947,
+        "uniform": 18.887,
+        "recent_mix_uniform": 18.924,
+        "temporal_context": 19.205
+      }
+    },
+    {
+      "cell": "market-seed123-4step",
+      "scene": "market",
+      "frame": 175,
+      "seconds": 7.292,
+      "rgb_mae": {
+        "full": 29.978,
+        "recent": 30.468,
+        "uniform": 36.853
+      },
+      "excess_above_both": 6.386,
+      "p95_by_mode": {
+        "full": 35.375,
+        "recent": 37.136,
+        "uniform": 34.944,
+        "recent_mix_uniform": 38.247,
+        "temporal_context": 35.503
+      }
+    },
+    {
+      "cell": "market-seed2026-4step",
+      "scene": "market",
+      "frame": 230,
+      "seconds": 9.583,
+      "rgb_mae": {
+        "full": 22.394,
+        "recent": 25.114,
+        "uniform": 31.252
+      },
+      "excess_above_both": 6.138,
+      "p95_by_mode": {
+        "full": 23.241,
+        "recent": 27.062,
+        "uniform": 24.331,
+        "recent_mix_uniform": 27.222,
+        "temporal_context": 28.822
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-4step",
+      "scene": "sculpture",
+      "frame": 238,
+      "seconds": 9.917,
+      "rgb_mae": {
+        "full": 17.006,
+        "recent": 21.023,
+        "uniform": 26.825
+      },
+      "excess_above_both": 5.802,
+      "p95_by_mode": {
+        "full": 20.607,
+        "recent": 27.497,
+        "uniform": 24.999,
+        "recent_mix_uniform": 21.774,
+        "temporal_context": 24.124
+      }
+    },
+    {
+      "cell": "sculpture-seed42-4step",
+      "scene": "sculpture",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.102,
+        "recent": 11.609,
+        "uniform": 17.123
+      },
+      "excess_above_both": 5.513,
+      "p95_by_mode": {
+        "full": 24.488,
+        "recent": 18.766,
+        "uniform": 23.566,
+        "recent_mix_uniform": 20.937,
+        "temporal_context": 19.257
+      }
+    },
+    {
+      "cell": "workshop-seed42-4step",
+      "scene": "workshop",
+      "frame": 246,
+      "seconds": 10.25,
+      "rgb_mae": {
+        "full": 15.868,
+        "recent": 15.459,
+        "uniform": 21.359
+      },
+      "excess_above_both": 5.491,
+      "p95_by_mode": {
+        "full": 16.749,
+        "recent": 31.668,
+        "uniform": 17.921,
+        "recent_mix_uniform": 29.732,
+        "temporal_context": 15.622
+      }
+    },
+    {
+      "cell": "runner-seed123-4step",
+      "scene": "runner",
+      "frame": 128,
+      "seconds": 5.333,
+      "rgb_mae": {
+        "full": 11.298,
+        "recent": 13.365,
+        "uniform": 18.437
+      },
+      "excess_above_both": 5.073,
+      "p95_by_mode": {
+        "full": 31.084,
+        "recent": 27.575,
+        "uniform": 21.641,
+        "recent_mix_uniform": 28.933,
+        "temporal_context": 28.937
+      }
+    },
+    {
+      "cell": "doorway-seed42-4step",
+      "scene": "doorway",
+      "frame": 288,
+      "seconds": 12.0,
+      "rgb_mae": {
+        "full": 11.614,
+        "recent": 9.159,
+        "uniform": 16.398
+      },
+      "excess_above_both": 4.784,
+      "p95_by_mode": {
+        "full": 17.79,
+        "recent": 17.551,
+        "uniform": 16.245,
+        "recent_mix_uniform": 18.839,
+        "temporal_context": 17.188
+      }
+    },
+    {
+      "cell": "platform-seed2026-4step",
+      "scene": "platform",
+      "frame": 160,
+      "seconds": 6.667,
+      "rgb_mae": {
+        "full": 4.529,
+        "recent": 4.863,
+        "uniform": 9.606
+      },
+      "excess_above_both": 4.743,
+      "p95_by_mode": {
+        "full": 13.722,
+        "recent": 19.607,
+        "uniform": 15.479,
+        "recent_mix_uniform": 15.508,
+        "temporal_context": 14.443
+      }
+    },
+    {
+      "cell": "runner-seed42-4step",
+      "scene": "runner",
+      "frame": 99,
+      "seconds": 4.125,
+      "rgb_mae": {
+        "full": 16.906,
+        "recent": 15.716,
+        "uniform": 21.151
+      },
+      "excess_above_both": 4.245,
+      "p95_by_mode": {
+        "full": 25.496,
+        "recent": 21.061,
+        "uniform": 19.799,
+        "recent_mix_uniform": 21.608,
+        "temporal_context": 19.676
+      }
+    },
+    {
+      "cell": "puppet-seed42-4step",
+      "scene": "puppet",
+      "frame": 147,
+      "seconds": 6.125,
+      "rgb_mae": {
+        "full": 10.675,
+        "recent": 15.292,
+        "uniform": 19.177
+      },
+      "excess_above_both": 3.885,
+      "p95_by_mode": {
+        "full": 14.485,
+        "recent": 15.16,
+        "uniform": 15.267,
+        "recent_mix_uniform": 15.413,
+        "temporal_context": 14.469
+      }
+    },
+    {
+      "cell": "puppet-seed2026-4step",
+      "scene": "puppet",
+      "frame": 152,
+      "seconds": 6.333,
+      "rgb_mae": {
+        "full": 4.884,
+        "recent": 4.942,
+        "uniform": 8.708
+      },
+      "excess_above_both": 3.765,
+      "p95_by_mode": {
+        "full": 17.656,
+        "recent": 15.524,
+        "uniform": 16.683,
+        "recent_mix_uniform": 12.824,
+        "temporal_context": 14.155
+      }
+    },
+    {
+      "cell": "cyclist-seed123-4step",
+      "scene": "cyclist",
+      "frame": 115,
+      "seconds": 4.792,
+      "rgb_mae": {
+        "full": 13.751,
+        "recent": 9.627,
+        "uniform": 17.076
+      },
+      "excess_above_both": 3.325,
+      "p95_by_mode": {
+        "full": 29.388,
+        "recent": 32.214,
+        "uniform": 25.712,
+        "recent_mix_uniform": 28.752,
+        "temporal_context": 27.057
+      }
+    },
+    {
+      "cell": "bridge-seed42-4step",
+      "scene": "bridge",
+      "frame": 263,
+      "seconds": 10.958,
+      "rgb_mae": {
+        "full": 19.456,
+        "recent": 18.789,
+        "uniform": 21.999
+      },
+      "excess_above_both": 2.543,
+      "p95_by_mode": {
+        "full": 26.422,
+        "recent": 28.699,
+        "uniform": 24.563,
+        "recent_mix_uniform": 27.354,
+        "temporal_context": 27.866
+      }
+    },
+    {
+      "cell": "workshop-seed123-4step",
+      "scene": "workshop",
+      "frame": 269,
+      "seconds": 11.208,
+      "rgb_mae": {
+        "full": 14.137,
+        "recent": 14.322,
+        "uniform": 16.833
+      },
+      "excess_above_both": 2.511,
+      "p95_by_mode": {
+        "full": 23.73,
+        "recent": 29.892,
+        "uniform": 19.89,
+        "recent_mix_uniform": 22.92,
+        "temporal_context": 22.073
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-4step",
+      "scene": "lighthouse",
+      "frame": 214,
+      "seconds": 8.917,
+      "rgb_mae": {
+        "full": 7.972,
+        "recent": 7.587,
+        "uniform": 10.38
+      },
+      "excess_above_both": 2.409,
+      "p95_by_mode": {
+        "full": 9.685,
+        "recent": 11.835,
+        "uniform": 9.858,
+        "recent_mix_uniform": 10.44,
+        "temporal_context": 9.818
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-4step",
+      "scene": "lighthouse",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 8.038,
+        "recent": 9.15,
+        "uniform": 10.522
+      },
+      "excess_above_both": 1.372,
+      "p95_by_mode": {
+        "full": 10.937,
+        "recent": 11.823,
+        "uniform": 10.533,
+        "recent_mix_uniform": 10.878,
+        "temporal_context": 10.725
+      }
+    },
+    {
+      "cell": "platform-seed123-4step",
+      "scene": "platform",
+      "frame": 148,
+      "seconds": 6.167,
+      "rgb_mae": {
+        "full": 7.502,
+        "recent": 7.905,
+        "uniform": 8.056
+      },
+      "excess_above_both": 0.151,
+      "p95_by_mode": {
+        "full": 23.223,
+        "recent": 28.789,
+        "uniform": 17.873,
+        "recent_mix_uniform": 24.87,
+        "temporal_context": 19.641
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-4step",
+      "scene": "lighthouse",
+      "frame": 81,
+      "seconds": 3.375,
+      "rgb_mae": {
+        "full": 2.477,
+        "recent": 2.234,
+        "uniform": 2.48
+      },
+      "excess_above_both": 0.003,
+      "p95_by_mode": {
+        "full": 9.49,
+        "recent": 18.969,
+        "uniform": 9.444,
+        "recent_mix_uniform": 13.943,
+        "temporal_context": 11.201
+      }
+    }
+  ],
+  "4step-recent_mix_uniform": [
+    {
+      "cell": "puppet-seed123-4step",
+      "scene": "puppet",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 2.677,
+        "recent": 4.3,
+        "recent_mix_uniform": 29.751
+      },
+      "excess_above_both": 25.451,
+      "p95_by_mode": {
+        "full": 22.401,
+        "recent": 24.947,
+        "uniform": 18.887,
+        "recent_mix_uniform": 18.924,
+        "temporal_context": 19.205
+      }
+    },
+    {
+      "cell": "workshop-seed42-4step",
+      "scene": "workshop",
+      "frame": 260,
+      "seconds": 10.833,
+      "rgb_mae": {
+        "full": 15.12,
+        "recent": 14.756,
+        "recent_mix_uniform": 30.64
+      },
+      "excess_above_both": 15.52,
+      "p95_by_mode": {
+        "full": 16.749,
+        "recent": 31.668,
+        "uniform": 17.921,
+        "recent_mix_uniform": 29.732,
+        "temporal_context": 15.622
+      }
+    },
+    {
+      "cell": "canal-seed42-4step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 12.699,
+        "recent": 25.431,
+        "recent_mix_uniform": 40.085
+      },
+      "excess_above_both": 14.654,
+      "p95_by_mode": {
+        "full": 22.892,
+        "recent": 25.067,
+        "uniform": 24.062,
+        "recent_mix_uniform": 23.975,
+        "temporal_context": 25.341
+      }
+    },
+    {
+      "cell": "doorway-seed2026-4step",
+      "scene": "doorway",
+      "frame": 185,
+      "seconds": 7.708,
+      "rgb_mae": {
+        "full": 8.319,
+        "recent": 5.726,
+        "recent_mix_uniform": 18.894
+      },
+      "excess_above_both": 10.575,
+      "p95_by_mode": {
+        "full": 18.019,
+        "recent": 10.716,
+        "uniform": 17.564,
+        "recent_mix_uniform": 17.967,
+        "temporal_context": 14.888
+      }
+    },
+    {
+      "cell": "canal-seed123-4step",
+      "scene": "canal",
+      "frame": 286,
+      "seconds": 11.917,
+      "rgb_mae": {
+        "full": 32.204,
+        "recent": 26.59,
+        "recent_mix_uniform": 42.777
+      },
+      "excess_above_both": 10.574,
+      "p95_by_mode": {
+        "full": 31.75,
+        "recent": 29.516,
+        "uniform": 36.031,
+        "recent_mix_uniform": 37.497,
+        "temporal_context": 35.53
+      }
+    },
+    {
+      "cell": "runner-seed123-4step",
+      "scene": "runner",
+      "frame": 157,
+      "seconds": 6.542,
+      "rgb_mae": {
+        "full": 19.333,
+        "recent": 19.222,
+        "recent_mix_uniform": 29.658
+      },
+      "excess_above_both": 10.324,
+      "p95_by_mode": {
+        "full": 31.084,
+        "recent": 27.575,
+        "uniform": 21.641,
+        "recent_mix_uniform": 28.933,
+        "temporal_context": 28.937
+      }
+    },
+    {
+      "cell": "puppet-seed42-4step",
+      "scene": "puppet",
+      "frame": 265,
+      "seconds": 11.042,
+      "rgb_mae": {
+        "full": 2.317,
+        "recent": 2.99,
+        "recent_mix_uniform": 12.923
+      },
+      "excess_above_both": 9.933,
+      "p95_by_mode": {
+        "full": 14.485,
+        "recent": 15.16,
+        "uniform": 15.267,
+        "recent_mix_uniform": 15.413,
+        "temporal_context": 14.469
+      }
+    },
+    {
+      "cell": "market-seed123-4step",
+      "scene": "market",
+      "frame": 235,
+      "seconds": 9.792,
+      "rgb_mae": {
+        "full": 29.366,
+        "recent": 26.924,
+        "recent_mix_uniform": 38.762
+      },
+      "excess_above_both": 9.397,
+      "p95_by_mode": {
+        "full": 35.375,
+        "recent": 37.136,
+        "uniform": 34.944,
+        "recent_mix_uniform": 38.247,
+        "temporal_context": 35.503
+      }
+    },
+    {
+      "cell": "sculpture-seed123-4step",
+      "scene": "sculpture",
+      "frame": 233,
+      "seconds": 9.708,
+      "rgb_mae": {
+        "full": 9.549,
+        "recent": 9.078,
+        "recent_mix_uniform": 18.755
+      },
+      "excess_above_both": 9.207,
+      "p95_by_mode": {
+        "full": 27.764,
+        "recent": 27.789,
+        "uniform": 29.676,
+        "recent_mix_uniform": 27.412,
+        "temporal_context": 27.269
+      }
+    },
+    {
+      "cell": "canal-seed2026-4step",
+      "scene": "canal",
+      "frame": 163,
+      "seconds": 6.792,
+      "rgb_mae": {
+        "full": 19.478,
+        "recent": 22.492,
+        "recent_mix_uniform": 31.675
+      },
+      "excess_above_both": 9.183,
+      "p95_by_mode": {
+        "full": 24.053,
+        "recent": 27.424,
+        "uniform": 24.766,
+        "recent_mix_uniform": 22.791,
+        "temporal_context": 30.817
+      }
+    },
+    {
+      "cell": "workshop-seed2026-4step",
+      "scene": "workshop",
+      "frame": 232,
+      "seconds": 9.667,
+      "rgb_mae": {
+        "full": 16.005,
+        "recent": 15.338,
+        "recent_mix_uniform": 25.047
+      },
+      "excess_above_both": 9.042,
+      "p95_by_mode": {
+        "full": 20.908,
+        "recent": 24.086,
+        "uniform": 24.568,
+        "recent_mix_uniform": 24.166,
+        "temporal_context": 20.935
+      }
+    },
+    {
+      "cell": "bridge-seed2026-4step",
+      "scene": "bridge",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 28.849,
+        "recent": 17.275,
+        "recent_mix_uniform": 37.251
+      },
+      "excess_above_both": 8.402,
+      "p95_by_mode": {
+        "full": 24.325,
+        "recent": 25.315,
+        "uniform": 24.335,
+        "recent_mix_uniform": 24.21,
+        "temporal_context": 24.9
+      }
+    },
+    {
+      "cell": "potter-seed2026-4step",
+      "scene": "potter",
+      "frame": 191,
+      "seconds": 7.958,
+      "rgb_mae": {
+        "full": 5.298,
+        "recent": 6.491,
+        "recent_mix_uniform": 14.408
+      },
+      "excess_above_both": 7.917,
+      "p95_by_mode": {
+        "full": 17.026,
+        "recent": 18.125,
+        "uniform": 17.384,
+        "recent_mix_uniform": 17.07,
+        "temporal_context": 17.249
+      }
+    },
+    {
+      "cell": "bridge-seed123-4step",
+      "scene": "bridge",
+      "frame": 156,
+      "seconds": 6.5,
+      "rgb_mae": {
+        "full": 17.168,
+        "recent": 15.84,
+        "recent_mix_uniform": 25.016
+      },
+      "excess_above_both": 7.848,
+      "p95_by_mode": {
+        "full": 36.447,
+        "recent": 30.927,
+        "uniform": 26.745,
+        "recent_mix_uniform": 26.769,
+        "temporal_context": 33.046
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-4step",
+      "scene": "sculpture",
+      "frame": 238,
+      "seconds": 9.917,
+      "rgb_mae": {
+        "full": 17.006,
+        "recent": 21.023,
+        "recent_mix_uniform": 28.595
+      },
+      "excess_above_both": 7.572,
+      "p95_by_mode": {
+        "full": 20.607,
+        "recent": 27.497,
+        "uniform": 24.999,
+        "recent_mix_uniform": 21.774,
+        "temporal_context": 24.124
+      }
+    },
+    {
+      "cell": "market-seed42-4step",
+      "scene": "market",
+      "frame": 292,
+      "seconds": 12.167,
+      "rgb_mae": {
+        "full": 16.296,
+        "recent": 20.355,
+        "recent_mix_uniform": 27.409
+      },
+      "excess_above_both": 7.054,
+      "p95_by_mode": {
+        "full": 26.4,
+        "recent": 30.761,
+        "uniform": 25.675,
+        "recent_mix_uniform": 28.218,
+        "temporal_context": 28.332
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-4step",
+      "scene": "cyclist",
+      "frame": 181,
+      "seconds": 7.542,
+      "rgb_mae": {
+        "full": 7.497,
+        "recent": 9.091,
+        "recent_mix_uniform": 15.881
+      },
+      "excess_above_both": 6.789,
+      "p95_by_mode": {
+        "full": 21.423,
+        "recent": 27.83,
+        "uniform": 24.184,
+        "recent_mix_uniform": 25.272,
+        "temporal_context": 26.711
+      }
+    },
+    {
+      "cell": "bridge-seed42-4step",
+      "scene": "bridge",
+      "frame": 267,
+      "seconds": 11.125,
+      "rgb_mae": {
+        "full": 19.058,
+        "recent": 18.339,
+        "recent_mix_uniform": 25.671
+      },
+      "excess_above_both": 6.613,
+      "p95_by_mode": {
+        "full": 26.422,
+        "recent": 28.699,
+        "uniform": 24.563,
+        "recent_mix_uniform": 27.354,
+        "temporal_context": 27.866
+      }
+    },
+    {
+      "cell": "potter-seed123-4step",
+      "scene": "potter",
+      "frame": 249,
+      "seconds": 10.375,
+      "rgb_mae": {
+        "full": 6.081,
+        "recent": 6.195,
+        "recent_mix_uniform": 12.643
+      },
+      "excess_above_both": 6.448,
+      "p95_by_mode": {
+        "full": 14.372,
+        "recent": 14.035,
+        "uniform": 14.694,
+        "recent_mix_uniform": 15.189,
+        "temporal_context": 14.377
+      }
+    },
+    {
+      "cell": "doorway-seed123-4step",
+      "scene": "doorway",
+      "frame": 134,
+      "seconds": 5.583,
+      "rgb_mae": {
+        "full": 8.634,
+        "recent": 10.284,
+        "recent_mix_uniform": 16.311
+      },
+      "excess_above_both": 6.026,
+      "p95_by_mode": {
+        "full": 22.449,
+        "recent": 24.885,
+        "uniform": 23.405,
+        "recent_mix_uniform": 21.497,
+        "temporal_context": 20.724
+      }
+    },
+    {
+      "cell": "market-seed2026-4step",
+      "scene": "market",
+      "frame": 275,
+      "seconds": 11.458,
+      "rgb_mae": {
+        "full": 10.852,
+        "recent": 17.702,
+        "recent_mix_uniform": 23.426
+      },
+      "excess_above_both": 5.724,
+      "p95_by_mode": {
+        "full": 23.241,
+        "recent": 27.062,
+        "uniform": 24.331,
+        "recent_mix_uniform": 27.222,
+        "temporal_context": 28.822
+      }
+    },
+    {
+      "cell": "doorway-seed42-4step",
+      "scene": "doorway",
+      "frame": 199,
+      "seconds": 8.292,
+      "rgb_mae": {
+        "full": 2.756,
+        "recent": 4.973,
+        "recent_mix_uniform": 10.537
+      },
+      "excess_above_both": 5.564,
+      "p95_by_mode": {
+        "full": 17.79,
+        "recent": 17.551,
+        "uniform": 16.245,
+        "recent_mix_uniform": 18.839,
+        "temporal_context": 17.188
+      }
+    },
+    {
+      "cell": "platform-seed42-4step",
+      "scene": "platform",
+      "frame": 274,
+      "seconds": 11.417,
+      "rgb_mae": {
+        "full": 8.02,
+        "recent": 8.729,
+        "recent_mix_uniform": 14.083
+      },
+      "excess_above_both": 5.355,
+      "p95_by_mode": {
+        "full": 15.309,
+        "recent": 20.643,
+        "uniform": 17.478,
+        "recent_mix_uniform": 19.409,
+        "temporal_context": 15.425
+      }
+    },
+    {
+      "cell": "cyclist-seed42-4step",
+      "scene": "cyclist",
+      "frame": 149,
+      "seconds": 6.208,
+      "rgb_mae": {
+        "full": 13.37,
+        "recent": 15.105,
+        "recent_mix_uniform": 20.139
+      },
+      "excess_above_both": 5.034,
+      "p95_by_mode": {
+        "full": 35.633,
+        "recent": 32.225,
+        "uniform": 31.252,
+        "recent_mix_uniform": 30.777,
+        "temporal_context": 26.637
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-4step",
+      "scene": "lighthouse",
+      "frame": 214,
+      "seconds": 8.917,
+      "rgb_mae": {
+        "full": 7.972,
+        "recent": 7.587,
+        "recent_mix_uniform": 12.792
+      },
+      "excess_above_both": 4.82,
+      "p95_by_mode": {
+        "full": 9.685,
+        "recent": 11.835,
+        "uniform": 9.858,
+        "recent_mix_uniform": 10.44,
+        "temporal_context": 9.818
+      }
+    },
+    {
+      "cell": "workshop-seed123-4step",
+      "scene": "workshop",
+      "frame": 291,
+      "seconds": 12.125,
+      "rgb_mae": {
+        "full": 11.867,
+        "recent": 16.708,
+        "recent_mix_uniform": 20.884
+      },
+      "excess_above_both": 4.176,
+      "p95_by_mode": {
+        "full": 23.73,
+        "recent": 29.892,
+        "uniform": 19.89,
+        "recent_mix_uniform": 22.92,
+        "temporal_context": 22.073
+      }
+    },
+    {
+      "cell": "platform-seed2026-4step",
+      "scene": "platform",
+      "frame": 274,
+      "seconds": 11.417,
+      "rgb_mae": {
+        "full": 7.361,
+        "recent": 10.782,
+        "recent_mix_uniform": 14.671
+      },
+      "excess_above_both": 3.889,
+      "p95_by_mode": {
+        "full": 13.722,
+        "recent": 19.607,
+        "uniform": 15.479,
+        "recent_mix_uniform": 15.508,
+        "temporal_context": 14.443
+      }
+    },
+    {
+      "cell": "puppet-seed2026-4step",
+      "scene": "puppet",
+      "frame": 151,
+      "seconds": 6.292,
+      "rgb_mae": {
+        "full": 6.441,
+        "recent": 6.577,
+        "recent_mix_uniform": 10.186
+      },
+      "excess_above_both": 3.61,
+      "p95_by_mode": {
+        "full": 17.656,
+        "recent": 15.524,
+        "uniform": 16.683,
+        "recent_mix_uniform": 12.824,
+        "temporal_context": 14.155
+      }
+    },
+    {
+      "cell": "cyclist-seed123-4step",
+      "scene": "cyclist",
+      "frame": 252,
+      "seconds": 10.5,
+      "rgb_mae": {
+        "full": 26.492,
+        "recent": 28.07,
+        "recent_mix_uniform": 30.546
+      },
+      "excess_above_both": 2.476,
+      "p95_by_mode": {
+        "full": 29.388,
+        "recent": 32.214,
+        "uniform": 25.712,
+        "recent_mix_uniform": 28.752,
+        "temporal_context": 27.057
+      }
+    },
+    {
+      "cell": "sculpture-seed42-4step",
+      "scene": "sculpture",
+      "frame": 238,
+      "seconds": 9.917,
+      "rgb_mae": {
+        "full": 15.752,
+        "recent": 14.411,
+        "recent_mix_uniform": 17.701
+      },
+      "excess_above_both": 1.948,
+      "p95_by_mode": {
+        "full": 24.488,
+        "recent": 18.766,
+        "uniform": 23.566,
+        "recent_mix_uniform": 20.937,
+        "temporal_context": 19.257
+      }
+    },
+    {
+      "cell": "runner-seed42-4step",
+      "scene": "runner",
+      "frame": 265,
+      "seconds": 11.042,
+      "rgb_mae": {
+        "full": 18.606,
+        "recent": 15.958,
+        "recent_mix_uniform": 20.539
+      },
+      "excess_above_both": 1.932,
+      "p95_by_mode": {
+        "full": 25.496,
+        "recent": 21.061,
+        "uniform": 19.799,
+        "recent_mix_uniform": 21.608,
+        "temporal_context": 19.676
+      }
+    },
+    {
+      "cell": "potter-seed42-4step",
+      "scene": "potter",
+      "frame": 292,
+      "seconds": 12.167,
+      "rgb_mae": {
+        "full": 2.306,
+        "recent": 4.151,
+        "recent_mix_uniform": 6.011
+      },
+      "excess_above_both": 1.861,
+      "p95_by_mode": {
+        "full": 17.199,
+        "recent": 15.869,
+        "uniform": 17.514,
+        "recent_mix_uniform": 17.513,
+        "temporal_context": 18.004
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-4step",
+      "scene": "lighthouse",
+      "frame": 167,
+      "seconds": 6.958,
+      "rgb_mae": {
+        "full": 5.363,
+        "recent": 5.595,
+        "recent_mix_uniform": 7.146
+      },
+      "excess_above_both": 1.551,
+      "p95_by_mode": {
+        "full": 10.937,
+        "recent": 11.823,
+        "uniform": 10.533,
+        "recent_mix_uniform": 10.878,
+        "temporal_context": 10.725
+      }
+    },
+    {
+      "cell": "runner-seed2026-4step",
+      "scene": "runner",
+      "frame": 152,
+      "seconds": 6.333,
+      "rgb_mae": {
+        "full": 9.186,
+        "recent": 8.828,
+        "recent_mix_uniform": 10.426
+      },
+      "excess_above_both": 1.24,
+      "p95_by_mode": {
+        "full": 12.801,
+        "recent": 15.423,
+        "uniform": 17.724,
+        "recent_mix_uniform": 10.512,
+        "temporal_context": 12.53
+      }
+    },
+    {
+      "cell": "platform-seed123-4step",
+      "scene": "platform",
+      "frame": 280,
+      "seconds": 11.667,
+      "rgb_mae": {
+        "full": 17.399,
+        "recent": 19.772,
+        "recent_mix_uniform": 20.865
+      },
+      "excess_above_both": 1.093,
+      "p95_by_mode": {
+        "full": 23.223,
+        "recent": 28.789,
+        "uniform": 17.873,
+        "recent_mix_uniform": 24.87,
+        "temporal_context": 19.641
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-4step",
+      "scene": "lighthouse",
+      "frame": 112,
+      "seconds": 4.667,
+      "rgb_mae": {
+        "full": 3.706,
+        "recent": 3.394,
+        "recent_mix_uniform": 4.452
+      },
+      "excess_above_both": 0.746,
+      "p95_by_mode": {
+        "full": 9.49,
+        "recent": 18.969,
+        "uniform": 9.444,
+        "recent_mix_uniform": 13.943,
+        "temporal_context": 11.201
+      }
+    }
+  ],
+  "4step-temporal_context": [
+    {
+      "cell": "canal-seed42-4step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 12.699,
+        "recent": 25.431,
+        "temporal_context": 45.882
+      },
+      "excess_above_both": 20.45,
+      "p95_by_mode": {
+        "full": 22.892,
+        "recent": 25.067,
+        "uniform": 24.062,
+        "recent_mix_uniform": 23.975,
+        "temporal_context": 25.341
+      }
+    },
+    {
+      "cell": "potter-seed42-4step",
+      "scene": "potter",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 16.721,
+        "recent": 17.778,
+        "temporal_context": 34.37
+      },
+      "excess_above_both": 16.592,
+      "p95_by_mode": {
+        "full": 17.199,
+        "recent": 15.869,
+        "uniform": 17.514,
+        "recent_mix_uniform": 17.513,
+        "temporal_context": 18.004
+      }
+    },
+    {
+      "cell": "canal-seed2026-4step",
+      "scene": "canal",
+      "frame": 217,
+      "seconds": 9.042,
+      "rgb_mae": {
+        "full": 7.813,
+        "recent": 19.979,
+        "temporal_context": 33.484
+      },
+      "excess_above_both": 13.505,
+      "p95_by_mode": {
+        "full": 24.053,
+        "recent": 27.424,
+        "uniform": 24.766,
+        "recent_mix_uniform": 22.791,
+        "temporal_context": 30.817
+      }
+    },
+    {
+      "cell": "runner-seed123-4step",
+      "scene": "runner",
+      "frame": 250,
+      "seconds": 10.417,
+      "rgb_mae": {
+        "full": 19.171,
+        "recent": 19.12,
+        "temporal_context": 31.364
+      },
+      "excess_above_both": 12.194,
+      "p95_by_mode": {
+        "full": 31.084,
+        "recent": 27.575,
+        "uniform": 21.641,
+        "recent_mix_uniform": 28.933,
+        "temporal_context": 28.937
+      }
+    },
+    {
+      "cell": "potter-seed2026-4step",
+      "scene": "potter",
+      "frame": 191,
+      "seconds": 7.958,
+      "rgb_mae": {
+        "full": 5.298,
+        "recent": 6.491,
+        "temporal_context": 18.234
+      },
+      "excess_above_both": 11.743,
+      "p95_by_mode": {
+        "full": 17.026,
+        "recent": 18.125,
+        "uniform": 17.384,
+        "recent_mix_uniform": 17.07,
+        "temporal_context": 17.249
+      }
+    },
+    {
+      "cell": "canal-seed123-4step",
+      "scene": "canal",
+      "frame": 172,
+      "seconds": 7.167,
+      "rgb_mae": {
+        "full": 14.03,
+        "recent": 13.522,
+        "temporal_context": 25.303
+      },
+      "excess_above_both": 11.273,
+      "p95_by_mode": {
+        "full": 31.75,
+        "recent": 29.516,
+        "uniform": 36.031,
+        "recent_mix_uniform": 37.497,
+        "temporal_context": 35.53
+      }
+    },
+    {
+      "cell": "workshop-seed2026-4step",
+      "scene": "workshop",
+      "frame": 286,
+      "seconds": 11.917,
+      "rgb_mae": {
+        "full": 8.328,
+        "recent": 13.774,
+        "temporal_context": 23.45
+      },
+      "excess_above_both": 9.676,
+      "p95_by_mode": {
+        "full": 20.908,
+        "recent": 24.086,
+        "uniform": 24.568,
+        "recent_mix_uniform": 24.166,
+        "temporal_context": 20.935
+      }
+    },
+    {
+      "cell": "bridge-seed2026-4step",
+      "scene": "bridge",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 28.849,
+        "recent": 17.275,
+        "temporal_context": 38.137
+      },
+      "excess_above_both": 9.288,
+      "p95_by_mode": {
+        "full": 24.325,
+        "recent": 25.315,
+        "uniform": 24.335,
+        "recent_mix_uniform": 24.21,
+        "temporal_context": 24.9
+      }
+    },
+    {
+      "cell": "bridge-seed123-4step",
+      "scene": "bridge",
+      "frame": 156,
+      "seconds": 6.5,
+      "rgb_mae": {
+        "full": 17.168,
+        "recent": 15.84,
+        "temporal_context": 25.339
+      },
+      "excess_above_both": 8.172,
+      "p95_by_mode": {
+        "full": 36.447,
+        "recent": 30.927,
+        "uniform": 26.745,
+        "recent_mix_uniform": 26.769,
+        "temporal_context": 33.046
+      }
+    },
+    {
+      "cell": "puppet-seed2026-4step",
+      "scene": "puppet",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 13.421,
+        "recent": 20.815,
+        "temporal_context": 28.939
+      },
+      "excess_above_both": 8.124,
+      "p95_by_mode": {
+        "full": 17.656,
+        "recent": 15.524,
+        "uniform": 16.683,
+        "recent_mix_uniform": 12.824,
+        "temporal_context": 14.155
+      }
+    },
+    {
+      "cell": "doorway-seed2026-4step",
+      "scene": "doorway",
+      "frame": 194,
+      "seconds": 8.083,
+      "rgb_mae": {
+        "full": 9.917,
+        "recent": 5.187,
+        "temporal_context": 17.985
+      },
+      "excess_above_both": 8.069,
+      "p95_by_mode": {
+        "full": 18.019,
+        "recent": 10.716,
+        "uniform": 17.564,
+        "recent_mix_uniform": 17.967,
+        "temporal_context": 14.888
+      }
+    },
+    {
+      "cell": "market-seed2026-4step",
+      "scene": "market",
+      "frame": 230,
+      "seconds": 9.583,
+      "rgb_mae": {
+        "full": 22.394,
+        "recent": 25.114,
+        "temporal_context": 32.914
+      },
+      "excess_above_both": 7.8,
+      "p95_by_mode": {
+        "full": 23.241,
+        "recent": 27.062,
+        "uniform": 24.331,
+        "recent_mix_uniform": 27.222,
+        "temporal_context": 28.822
+      }
+    },
+    {
+      "cell": "cyclist-seed42-4step",
+      "scene": "cyclist",
+      "frame": 153,
+      "seconds": 6.375,
+      "rgb_mae": {
+        "full": 13.683,
+        "recent": 14.603,
+        "temporal_context": 21.929
+      },
+      "excess_above_both": 7.325,
+      "p95_by_mode": {
+        "full": 35.633,
+        "recent": 32.225,
+        "uniform": 31.252,
+        "recent_mix_uniform": 30.777,
+        "temporal_context": 26.637
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-4step",
+      "scene": "cyclist",
+      "frame": 291,
+      "seconds": 12.125,
+      "rgb_mae": {
+        "full": 11.119,
+        "recent": 17.053,
+        "temporal_context": 24.163
+      },
+      "excess_above_both": 7.109,
+      "p95_by_mode": {
+        "full": 21.423,
+        "recent": 27.83,
+        "uniform": 24.184,
+        "recent_mix_uniform": 25.272,
+        "temporal_context": 26.711
+      }
+    },
+    {
+      "cell": "sculpture-seed123-4step",
+      "scene": "sculpture",
+      "frame": 228,
+      "seconds": 9.5,
+      "rgb_mae": {
+        "full": 3.264,
+        "recent": 4.373,
+        "temporal_context": 10.891
+      },
+      "excess_above_both": 6.517,
+      "p95_by_mode": {
+        "full": 27.764,
+        "recent": 27.789,
+        "uniform": 29.676,
+        "recent_mix_uniform": 27.412,
+        "temporal_context": 27.269
+      }
+    },
+    {
+      "cell": "market-seed123-4step",
+      "scene": "market",
+      "frame": 231,
+      "seconds": 9.625,
+      "rgb_mae": {
+        "full": 28.125,
+        "recent": 25.014,
+        "temporal_context": 34.537
+      },
+      "excess_above_both": 6.412,
+      "p95_by_mode": {
+        "full": 35.375,
+        "recent": 37.136,
+        "uniform": 34.944,
+        "recent_mix_uniform": 38.247,
+        "temporal_context": 35.503
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-4step",
+      "scene": "lighthouse",
+      "frame": 171,
+      "seconds": 7.125,
+      "rgb_mae": {
+        "full": 3.319,
+        "recent": 4.922,
+        "temporal_context": 10.307
+      },
+      "excess_above_both": 5.385,
+      "p95_by_mode": {
+        "full": 10.937,
+        "recent": 11.823,
+        "uniform": 10.533,
+        "recent_mix_uniform": 10.878,
+        "temporal_context": 10.725
+      }
+    },
+    {
+      "cell": "doorway-seed123-4step",
+      "scene": "doorway",
+      "frame": 130,
+      "seconds": 5.417,
+      "rgb_mae": {
+        "full": 11.89,
+        "recent": 8.609,
+        "temporal_context": 17.206
+      },
+      "excess_above_both": 5.317,
+      "p95_by_mode": {
+        "full": 22.449,
+        "recent": 24.885,
+        "uniform": 23.405,
+        "recent_mix_uniform": 21.497,
+        "temporal_context": 20.724
+      }
+    },
+    {
+      "cell": "market-seed42-4step",
+      "scene": "market",
+      "frame": 153,
+      "seconds": 6.375,
+      "rgb_mae": {
+        "full": 12.762,
+        "recent": 13.945,
+        "temporal_context": 19.112
+      },
+      "excess_above_both": 5.167,
+      "p95_by_mode": {
+        "full": 26.4,
+        "recent": 30.761,
+        "uniform": 25.675,
+        "recent_mix_uniform": 28.218,
+        "temporal_context": 28.332
+      }
+    },
+    {
+      "cell": "cyclist-seed123-4step",
+      "scene": "cyclist",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 30.332,
+        "recent": 25.488,
+        "temporal_context": 35.347
+      },
+      "excess_above_both": 5.015,
+      "p95_by_mode": {
+        "full": 29.388,
+        "recent": 32.214,
+        "uniform": 25.712,
+        "recent_mix_uniform": 28.752,
+        "temporal_context": 27.057
+      }
+    },
+    {
+      "cell": "doorway-seed42-4step",
+      "scene": "doorway",
+      "frame": 181,
+      "seconds": 7.542,
+      "rgb_mae": {
+        "full": 4.621,
+        "recent": 4.096,
+        "temporal_context": 9.568
+      },
+      "excess_above_both": 4.947,
+      "p95_by_mode": {
+        "full": 17.79,
+        "recent": 17.551,
+        "uniform": 16.245,
+        "recent_mix_uniform": 18.839,
+        "temporal_context": 17.188
+      }
+    },
+    {
+      "cell": "puppet-seed123-4step",
+      "scene": "puppet",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 2.677,
+        "recent": 4.3,
+        "temporal_context": 8.284
+      },
+      "excess_above_both": 3.984,
+      "p95_by_mode": {
+        "full": 22.401,
+        "recent": 24.947,
+        "uniform": 18.887,
+        "recent_mix_uniform": 18.924,
+        "temporal_context": 19.205
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-4step",
+      "scene": "sculpture",
+      "frame": 238,
+      "seconds": 9.917,
+      "rgb_mae": {
+        "full": 17.006,
+        "recent": 21.023,
+        "temporal_context": 24.916
+      },
+      "excess_above_both": 3.893,
+      "p95_by_mode": {
+        "full": 20.607,
+        "recent": 27.497,
+        "uniform": 24.999,
+        "recent_mix_uniform": 21.774,
+        "temporal_context": 24.124
+      }
+    },
+    {
+      "cell": "bridge-seed42-4step",
+      "scene": "bridge",
+      "frame": 291,
+      "seconds": 12.125,
+      "rgb_mae": {
+        "full": 22.447,
+        "recent": 24.87,
+        "temporal_context": 28.698
+      },
+      "excess_above_both": 3.828,
+      "p95_by_mode": {
+        "full": 26.422,
+        "recent": 28.699,
+        "uniform": 24.563,
+        "recent_mix_uniform": 27.354,
+        "temporal_context": 27.866
+      }
+    },
+    {
+      "cell": "platform-seed42-4step",
+      "scene": "platform",
+      "frame": 177,
+      "seconds": 7.375,
+      "rgb_mae": {
+        "full": 5.005,
+        "recent": 5.267,
+        "temporal_context": 9.074
+      },
+      "excess_above_both": 3.806,
+      "p95_by_mode": {
+        "full": 15.309,
+        "recent": 20.643,
+        "uniform": 17.478,
+        "recent_mix_uniform": 19.409,
+        "temporal_context": 15.425
+      }
+    },
+    {
+      "cell": "runner-seed42-4step",
+      "scene": "runner",
+      "frame": 284,
+      "seconds": 11.833,
+      "rgb_mae": {
+        "full": 16.349,
+        "recent": 11.657,
+        "temporal_context": 19.798
+      },
+      "excess_above_both": 3.449,
+      "p95_by_mode": {
+        "full": 25.496,
+        "recent": 21.061,
+        "uniform": 19.799,
+        "recent_mix_uniform": 21.608,
+        "temporal_context": 19.676
+      }
+    },
+    {
+      "cell": "platform-seed2026-4step",
+      "scene": "platform",
+      "frame": 148,
+      "seconds": 6.167,
+      "rgb_mae": {
+        "full": 4.949,
+        "recent": 6.11,
+        "temporal_context": 9.339
+      },
+      "excess_above_both": 3.229,
+      "p95_by_mode": {
+        "full": 13.722,
+        "recent": 19.607,
+        "uniform": 15.479,
+        "recent_mix_uniform": 15.508,
+        "temporal_context": 14.443
+      }
+    },
+    {
+      "cell": "potter-seed123-4step",
+      "scene": "potter",
+      "frame": 233,
+      "seconds": 9.708,
+      "rgb_mae": {
+        "full": 6.722,
+        "recent": 11.257,
+        "temporal_context": 14.007
+      },
+      "excess_above_both": 2.75,
+      "p95_by_mode": {
+        "full": 14.372,
+        "recent": 14.035,
+        "uniform": 14.694,
+        "recent_mix_uniform": 15.189,
+        "temporal_context": 14.377
+      }
+    },
+    {
+      "cell": "runner-seed2026-4step",
+      "scene": "runner",
+      "frame": 284,
+      "seconds": 11.833,
+      "rgb_mae": {
+        "full": 10.689,
+        "recent": 9.658,
+        "temporal_context": 13.134
+      },
+      "excess_above_both": 2.445,
+      "p95_by_mode": {
+        "full": 12.801,
+        "recent": 15.423,
+        "uniform": 17.724,
+        "recent_mix_uniform": 10.512,
+        "temporal_context": 12.53
+      }
+    },
+    {
+      "cell": "platform-seed123-4step",
+      "scene": "platform",
+      "frame": 213,
+      "seconds": 8.875,
+      "rgb_mae": {
+        "full": 17.508,
+        "recent": 17.816,
+        "temporal_context": 20.175
+      },
+      "excess_above_both": 2.359,
+      "p95_by_mode": {
+        "full": 23.223,
+        "recent": 28.789,
+        "uniform": 17.873,
+        "recent_mix_uniform": 24.87,
+        "temporal_context": 19.641
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-4step",
+      "scene": "lighthouse",
+      "frame": 204,
+      "seconds": 8.5,
+      "rgb_mae": {
+        "full": 8.754,
+        "recent": 7.092,
+        "temporal_context": 10.627
+      },
+      "excess_above_both": 1.873,
+      "p95_by_mode": {
+        "full": 9.685,
+        "recent": 11.835,
+        "uniform": 9.858,
+        "recent_mix_uniform": 10.44,
+        "temporal_context": 9.818
+      }
+    },
+    {
+      "cell": "workshop-seed42-4step",
+      "scene": "workshop",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 20.008,
+        "recent": 22.806,
+        "temporal_context": 24.574
+      },
+      "excess_above_both": 1.768,
+      "p95_by_mode": {
+        "full": 16.749,
+        "recent": 31.668,
+        "uniform": 17.921,
+        "recent_mix_uniform": 29.732,
+        "temporal_context": 15.622
+      }
+    },
+    {
+      "cell": "workshop-seed123-4step",
+      "scene": "workshop",
+      "frame": 281,
+      "seconds": 11.708,
+      "rgb_mae": {
+        "full": 15.297,
+        "recent": 15.43,
+        "temporal_context": 16.968
+      },
+      "excess_above_both": 1.537,
+      "p95_by_mode": {
+        "full": 23.73,
+        "recent": 29.892,
+        "uniform": 19.89,
+        "recent_mix_uniform": 22.92,
+        "temporal_context": 22.073
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-4step",
+      "scene": "lighthouse",
+      "frame": 161,
+      "seconds": 6.708,
+      "rgb_mae": {
+        "full": 8.86,
+        "recent": 8.714,
+        "temporal_context": 10.0
+      },
+      "excess_above_both": 1.14,
+      "p95_by_mode": {
+        "full": 9.49,
+        "recent": 18.969,
+        "uniform": 9.444,
+        "recent_mix_uniform": 13.943,
+        "temporal_context": 11.201
+      }
+    },
+    {
+      "cell": "puppet-seed42-4step",
+      "scene": "puppet",
+      "frame": 254,
+      "seconds": 10.583,
+      "rgb_mae": {
+        "full": 3.872,
+        "recent": 3.459,
+        "temporal_context": 4.419
+      },
+      "excess_above_both": 0.547,
+      "p95_by_mode": {
+        "full": 14.485,
+        "recent": 15.16,
+        "uniform": 15.267,
+        "recent_mix_uniform": 15.413,
+        "temporal_context": 14.469
+      }
+    },
+    {
+      "cell": "sculpture-seed42-4step",
+      "scene": "sculpture",
+      "frame": 102,
+      "seconds": 4.25,
+      "rgb_mae": {
+        "full": 8.586,
+        "recent": 8.371,
+        "temporal_context": 8.811
+      },
+      "excess_above_both": 0.225,
+      "p95_by_mode": {
+        "full": 24.488,
+        "recent": 18.766,
+        "uniform": 23.566,
+        "recent_mix_uniform": 20.937,
+        "temporal_context": 19.257
+      }
+    }
+  ],
+  "8step-uniform": [
+    {
+      "cell": "sculpture-seed123-8step",
+      "scene": "sculpture",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 18.945,
+        "recent": 15.444,
+        "uniform": 51.181
+      },
+      "excess_above_both": 32.236,
+      "p95_by_mode": {
+        "full": 25.628,
+        "recent": 24.381,
+        "uniform": 31.712,
+        "recent_mix_uniform": 17.877,
+        "temporal_context": 35.746
+      }
+    },
+    {
+      "cell": "puppet-seed2026-8step",
+      "scene": "puppet",
+      "frame": 164,
+      "seconds": 6.833,
+      "rgb_mae": {
+        "full": 14.337,
+        "recent": 11.488,
+        "uniform": 43.796
+      },
+      "excess_above_both": 29.459,
+      "p95_by_mode": {
+        "full": 18.586,
+        "recent": 19.54,
+        "uniform": 32.159,
+        "recent_mix_uniform": 23.62,
+        "temporal_context": 32.376
+      }
+    },
+    {
+      "cell": "canal-seed42-8step",
+      "scene": "canal",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 21.825,
+        "recent": 25.714,
+        "uniform": 46.584
+      },
+      "excess_above_both": 20.87,
+      "p95_by_mode": {
+        "full": 26.408,
+        "recent": 26.821,
+        "uniform": 28.5,
+        "recent_mix_uniform": 25.834,
+        "temporal_context": 27.772
+      }
+    },
+    {
+      "cell": "puppet-seed42-8step",
+      "scene": "puppet",
+      "frame": 147,
+      "seconds": 6.125,
+      "rgb_mae": {
+        "full": 3.27,
+        "recent": 10.131,
+        "uniform": 30.729
+      },
+      "excess_above_both": 20.598,
+      "p95_by_mode": {
+        "full": 21.119,
+        "recent": 16.829,
+        "uniform": 21.442,
+        "recent_mix_uniform": 21.185,
+        "temporal_context": 21.287
+      }
+    },
+    {
+      "cell": "canal-seed123-8step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 36.21,
+        "recent": 36.181,
+        "uniform": 54.873
+      },
+      "excess_above_both": 18.663,
+      "p95_by_mode": {
+        "full": 48.192,
+        "recent": 59.698,
+        "uniform": 46.229,
+        "recent_mix_uniform": 45.497,
+        "temporal_context": 47.364
+      }
+    },
+    {
+      "cell": "doorway-seed42-8step",
+      "scene": "doorway",
+      "frame": 280,
+      "seconds": 11.667,
+      "rgb_mae": {
+        "full": 12.706,
+        "recent": 11.212,
+        "uniform": 30.5
+      },
+      "excess_above_both": 17.793,
+      "p95_by_mode": {
+        "full": 26.664,
+        "recent": 29.12,
+        "uniform": 26.378,
+        "recent_mix_uniform": 25.435,
+        "temporal_context": 25.424
+      }
+    },
+    {
+      "cell": "market-seed123-8step",
+      "scene": "market",
+      "frame": 199,
+      "seconds": 8.292,
+      "rgb_mae": {
+        "full": 14.84,
+        "recent": 16.382,
+        "uniform": 30.364
+      },
+      "excess_above_both": 13.982,
+      "p95_by_mode": {
+        "full": 36.911,
+        "recent": 44.833,
+        "uniform": 37.222,
+        "recent_mix_uniform": 32.922,
+        "temporal_context": 37.466
+      }
+    },
+    {
+      "cell": "doorway-seed123-8step",
+      "scene": "doorway",
+      "frame": 274,
+      "seconds": 11.417,
+      "rgb_mae": {
+        "full": 10.961,
+        "recent": 11.356,
+        "uniform": 24.73
+      },
+      "excess_above_both": 13.374,
+      "p95_by_mode": {
+        "full": 21.44,
+        "recent": 19.768,
+        "uniform": 26.031,
+        "recent_mix_uniform": 20.303,
+        "temporal_context": 21.783
+      }
+    },
+    {
+      "cell": "bridge-seed42-8step",
+      "scene": "bridge",
+      "frame": 248,
+      "seconds": 10.333,
+      "rgb_mae": {
+        "full": 21.94,
+        "recent": 23.468,
+        "uniform": 36.738
+      },
+      "excess_above_both": 13.27,
+      "p95_by_mode": {
+        "full": 30.457,
+        "recent": 30.485,
+        "uniform": 32.172,
+        "recent_mix_uniform": 29.239,
+        "temporal_context": 31.36
+      }
+    },
+    {
+      "cell": "cyclist-seed123-8step",
+      "scene": "cyclist",
+      "frame": 253,
+      "seconds": 10.542,
+      "rgb_mae": {
+        "full": 24.483,
+        "recent": 22.434,
+        "uniform": 37.554
+      },
+      "excess_above_both": 13.071,
+      "p95_by_mode": {
+        "full": 33.915,
+        "recent": 27.317,
+        "uniform": 36.477,
+        "recent_mix_uniform": 38.13,
+        "temporal_context": 35.24
+      }
+    },
+    {
+      "cell": "market-seed42-8step",
+      "scene": "market",
+      "frame": 233,
+      "seconds": 9.708,
+      "rgb_mae": {
+        "full": 12.312,
+        "recent": 20.797,
+        "uniform": 33.791
+      },
+      "excess_above_both": 12.994,
+      "p95_by_mode": {
+        "full": 24.931,
+        "recent": 29.058,
+        "uniform": 33.01,
+        "recent_mix_uniform": 21.408,
+        "temporal_context": 25.486
+      }
+    },
+    {
+      "cell": "sculpture-seed42-8step",
+      "scene": "sculpture",
+      "frame": 228,
+      "seconds": 9.5,
+      "rgb_mae": {
+        "full": 14.048,
+        "recent": 8.803,
+        "uniform": 26.894
+      },
+      "excess_above_both": 12.845,
+      "p95_by_mode": {
+        "full": 29.31,
+        "recent": 21.639,
+        "uniform": 29.942,
+        "recent_mix_uniform": 28.732,
+        "temporal_context": 26.863
+      }
+    },
+    {
+      "cell": "bridge-seed123-8step",
+      "scene": "bridge",
+      "frame": 193,
+      "seconds": 8.042,
+      "rgb_mae": {
+        "full": 7.561,
+        "recent": 16.687,
+        "uniform": 29.423
+      },
+      "excess_above_both": 12.736,
+      "p95_by_mode": {
+        "full": 32.443,
+        "recent": 37.051,
+        "uniform": 34.32,
+        "recent_mix_uniform": 36.707,
+        "temporal_context": 34.641
+      }
+    },
+    {
+      "cell": "potter-seed123-8step",
+      "scene": "potter",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.033,
+        "recent": 10.355,
+        "uniform": 23.53
+      },
+      "excess_above_both": 12.498,
+      "p95_by_mode": {
+        "full": 18.323,
+        "recent": 20.012,
+        "uniform": 18.562,
+        "recent_mix_uniform": 18.307,
+        "temporal_context": 18.317
+      }
+    },
+    {
+      "cell": "doorway-seed2026-8step",
+      "scene": "doorway",
+      "frame": 193,
+      "seconds": 8.042,
+      "rgb_mae": {
+        "full": 9.694,
+        "recent": 18.508,
+        "uniform": 30.445
+      },
+      "excess_above_both": 11.937,
+      "p95_by_mode": {
+        "full": 23.215,
+        "recent": 18.49,
+        "uniform": 20.984,
+        "recent_mix_uniform": 21.032,
+        "temporal_context": 17.544
+      }
+    },
+    {
+      "cell": "workshop-seed42-8step",
+      "scene": "workshop",
+      "frame": 160,
+      "seconds": 6.667,
+      "rgb_mae": {
+        "full": 15.417,
+        "recent": 14.888,
+        "uniform": 25.554
+      },
+      "excess_above_both": 10.136,
+      "p95_by_mode": {
+        "full": 33.206,
+        "recent": 26.799,
+        "uniform": 25.76,
+        "recent_mix_uniform": 27.937,
+        "temporal_context": 25.561
+      }
+    },
+    {
+      "cell": "platform-seed2026-8step",
+      "scene": "platform",
+      "frame": 147,
+      "seconds": 6.125,
+      "rgb_mae": {
+        "full": 22.237,
+        "recent": 26.699,
+        "uniform": 36.525
+      },
+      "excess_above_both": 9.825,
+      "p95_by_mode": {
+        "full": 31.415,
+        "recent": 27.405,
+        "uniform": 21.9,
+        "recent_mix_uniform": 25.672,
+        "temporal_context": 28.853
+      }
+    },
+    {
+      "cell": "market-seed2026-8step",
+      "scene": "market",
+      "frame": 251,
+      "seconds": 10.458,
+      "rgb_mae": {
+        "full": 28.983,
+        "recent": 30.933,
+        "uniform": 40.455
+      },
+      "excess_above_both": 9.523,
+      "p95_by_mode": {
+        "full": 32.742,
+        "recent": 35.602,
+        "uniform": 32.557,
+        "recent_mix_uniform": 34.304,
+        "temporal_context": 37.201
+      }
+    },
+    {
+      "cell": "platform-seed123-8step",
+      "scene": "platform",
+      "frame": 269,
+      "seconds": 11.208,
+      "rgb_mae": {
+        "full": 15.348,
+        "recent": 15.395,
+        "uniform": 24.021
+      },
+      "excess_above_both": 8.626,
+      "p95_by_mode": {
+        "full": 26.215,
+        "recent": 34.294,
+        "uniform": 32.581,
+        "recent_mix_uniform": 30.771,
+        "temporal_context": 26.149
+      }
+    },
+    {
+      "cell": "puppet-seed123-8step",
+      "scene": "puppet",
+      "frame": 285,
+      "seconds": 11.875,
+      "rgb_mae": {
+        "full": 3.131,
+        "recent": 2.146,
+        "uniform": 11.184
+      },
+      "excess_above_both": 8.053,
+      "p95_by_mode": {
+        "full": 25.077,
+        "recent": 25.157,
+        "uniform": 21.444,
+        "recent_mix_uniform": 20.872,
+        "temporal_context": 20.995
+      }
+    },
+    {
+      "cell": "runner-seed2026-8step",
+      "scene": "runner",
+      "frame": 168,
+      "seconds": 7.0,
+      "rgb_mae": {
+        "full": 9.787,
+        "recent": 6.498,
+        "uniform": 16.753
+      },
+      "excess_above_both": 6.966,
+      "p95_by_mode": {
+        "full": 15.321,
+        "recent": 12.89,
+        "uniform": 17.37,
+        "recent_mix_uniform": 14.729,
+        "temporal_context": 15.744
+      }
+    },
+    {
+      "cell": "bridge-seed2026-8step",
+      "scene": "bridge",
+      "frame": 182,
+      "seconds": 7.583,
+      "rgb_mae": {
+        "full": 9.833,
+        "recent": 11.324,
+        "uniform": 18.226
+      },
+      "excess_above_both": 6.902,
+      "p95_by_mode": {
+        "full": 26.749,
+        "recent": 28.06,
+        "uniform": 26.974,
+        "recent_mix_uniform": 27.474,
+        "temporal_context": 26.809
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-8step",
+      "scene": "cyclist",
+      "frame": 236,
+      "seconds": 9.833,
+      "rgb_mae": {
+        "full": 22.724,
+        "recent": 26.547,
+        "uniform": 33.444
+      },
+      "excess_above_both": 6.897,
+      "p95_by_mode": {
+        "full": 26.714,
+        "recent": 26.918,
+        "uniform": 27.763,
+        "recent_mix_uniform": 27.264,
+        "temporal_context": 27.372
+      }
+    },
+    {
+      "cell": "cyclist-seed42-8step",
+      "scene": "cyclist",
+      "frame": 204,
+      "seconds": 8.5,
+      "rgb_mae": {
+        "full": 30.264,
+        "recent": 30.341,
+        "uniform": 36.846
+      },
+      "excess_above_both": 6.505,
+      "p95_by_mode": {
+        "full": 28.66,
+        "recent": 37.209,
+        "uniform": 27.826,
+        "recent_mix_uniform": 30.085,
+        "temporal_context": 25.693
+      }
+    },
+    {
+      "cell": "canal-seed2026-8step",
+      "scene": "canal",
+      "frame": 188,
+      "seconds": 7.833,
+      "rgb_mae": {
+        "full": 7.147,
+        "recent": 10.016,
+        "uniform": 15.435
+      },
+      "excess_above_both": 5.419,
+      "p95_by_mode": {
+        "full": 31.358,
+        "recent": 32.496,
+        "uniform": 31.432,
+        "recent_mix_uniform": 39.211,
+        "temporal_context": 40.371
+      }
+    },
+    {
+      "cell": "potter-seed42-8step",
+      "scene": "potter",
+      "frame": 208,
+      "seconds": 8.667,
+      "rgb_mae": {
+        "full": 18.483,
+        "recent": 14.906,
+        "uniform": 23.779
+      },
+      "excess_above_both": 5.296,
+      "p95_by_mode": {
+        "full": 25.653,
+        "recent": 25.565,
+        "uniform": 24.25,
+        "recent_mix_uniform": 24.271,
+        "temporal_context": 24.261
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-8step",
+      "scene": "sculpture",
+      "frame": 238,
+      "seconds": 9.917,
+      "rgb_mae": {
+        "full": 31.817,
+        "recent": 27.303,
+        "uniform": 36.871
+      },
+      "excess_above_both": 5.053,
+      "p95_by_mode": {
+        "full": 29.832,
+        "recent": 27.288,
+        "uniform": 26.94,
+        "recent_mix_uniform": 28.255,
+        "temporal_context": 27.722
+      }
+    },
+    {
+      "cell": "workshop-seed123-8step",
+      "scene": "workshop",
+      "frame": 281,
+      "seconds": 11.708,
+      "rgb_mae": {
+        "full": 20.596,
+        "recent": 26.01,
+        "uniform": 30.806
+      },
+      "excess_above_both": 4.796,
+      "p95_by_mode": {
+        "full": 30.859,
+        "recent": 39.542,
+        "uniform": 33.591,
+        "recent_mix_uniform": 36.337,
+        "temporal_context": 33.508
+      }
+    },
+    {
+      "cell": "potter-seed2026-8step",
+      "scene": "potter",
+      "frame": 191,
+      "seconds": 7.958,
+      "rgb_mae": {
+        "full": 3.043,
+        "recent": 8.597,
+        "uniform": 12.855
+      },
+      "excess_above_both": 4.258,
+      "p95_by_mode": {
+        "full": 24.469,
+        "recent": 17.469,
+        "uniform": 21.973,
+        "recent_mix_uniform": 20.531,
+        "temporal_context": 19.598
+      }
+    },
+    {
+      "cell": "platform-seed42-8step",
+      "scene": "platform",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.312,
+        "recent": 12.371,
+        "uniform": 15.636
+      },
+      "excess_above_both": 3.264,
+      "p95_by_mode": {
+        "full": 17.999,
+        "recent": 20.62,
+        "uniform": 18.799,
+        "recent_mix_uniform": 18.459,
+        "temporal_context": 18.366
+      }
+    },
+    {
+      "cell": "runner-seed123-8step",
+      "scene": "runner",
+      "frame": 153,
+      "seconds": 6.375,
+      "rgb_mae": {
+        "full": 17.899,
+        "recent": 21.69,
+        "uniform": 24.634
+      },
+      "excess_above_both": 2.945,
+      "p95_by_mode": {
+        "full": 26.888,
+        "recent": 30.391,
+        "uniform": 25.011,
+        "recent_mix_uniform": 24.465,
+        "temporal_context": 27.383
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-8step",
+      "scene": "lighthouse",
+      "frame": 175,
+      "seconds": 7.292,
+      "rgb_mae": {
+        "full": 8.916,
+        "recent": 5.997,
+        "uniform": 11.588
+      },
+      "excess_above_both": 2.673,
+      "p95_by_mode": {
+        "full": 11.032,
+        "recent": 11.338,
+        "uniform": 10.943,
+        "recent_mix_uniform": 10.964,
+        "temporal_context": 10.924
+      }
+    },
+    {
+      "cell": "runner-seed42-8step",
+      "scene": "runner",
+      "frame": 250,
+      "seconds": 10.417,
+      "rgb_mae": {
+        "full": 15.648,
+        "recent": 16.378,
+        "uniform": 18.507
+      },
+      "excess_above_both": 2.128,
+      "p95_by_mode": {
+        "full": 26.027,
+        "recent": 24.688,
+        "uniform": 22.51,
+        "recent_mix_uniform": 25.119,
+        "temporal_context": 23.738
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-8step",
+      "scene": "lighthouse",
+      "frame": 250,
+      "seconds": 10.417,
+      "rgb_mae": {
+        "full": 5.397,
+        "recent": 5.41,
+        "uniform": 7.381
+      },
+      "excess_above_both": 1.97,
+      "p95_by_mode": {
+        "full": 10.729,
+        "recent": 12.491,
+        "uniform": 10.844,
+        "recent_mix_uniform": 11.092,
+        "temporal_context": 11.293
+      }
+    },
+    {
+      "cell": "workshop-seed2026-8step",
+      "scene": "workshop",
+      "frame": 98,
+      "seconds": 4.083,
+      "rgb_mae": {
+        "full": 6.268,
+        "recent": 5.778,
+        "uniform": 6.449
+      },
+      "excess_above_both": 0.181,
+      "p95_by_mode": {
+        "full": 34.707,
+        "recent": 39.572,
+        "uniform": 25.855,
+        "recent_mix_uniform": 33.574,
+        "temporal_context": 37.435
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-8step",
+      "scene": "lighthouse",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 13.8,
+        "recent": 12.115,
+        "uniform": 13.813
+      },
+      "excess_above_both": 0.013,
+      "p95_by_mode": {
+        "full": 12.515,
+        "recent": 14.977,
+        "uniform": 8.943,
+        "recent_mix_uniform": 11.829,
+        "temporal_context": 12.813
+      }
+    }
+  ],
+  "8step-recent_mix_uniform": [
+    {
+      "cell": "puppet-seed2026-8step",
+      "scene": "puppet",
+      "frame": 194,
+      "seconds": 8.083,
+      "rgb_mae": {
+        "full": 24.408,
+        "recent": 16.696,
+        "recent_mix_uniform": 44.366
+      },
+      "excess_above_both": 19.958,
+      "p95_by_mode": {
+        "full": 18.586,
+        "recent": 19.54,
+        "uniform": 32.159,
+        "recent_mix_uniform": 23.62,
+        "temporal_context": 32.376
+      }
+    },
+    {
+      "cell": "workshop-seed123-8step",
+      "scene": "workshop",
+      "frame": 257,
+      "seconds": 10.708,
+      "rgb_mae": {
+        "full": 25.4,
+        "recent": 30.645,
+        "recent_mix_uniform": 50.237
+      },
+      "excess_above_both": 19.592,
+      "p95_by_mode": {
+        "full": 30.859,
+        "recent": 39.542,
+        "uniform": 33.591,
+        "recent_mix_uniform": 36.337,
+        "temporal_context": 33.508
+      }
+    },
+    {
+      "cell": "bridge-seed123-8step",
+      "scene": "bridge",
+      "frame": 289,
+      "seconds": 12.042,
+      "rgb_mae": {
+        "full": 9.624,
+        "recent": 10.094,
+        "recent_mix_uniform": 28.782
+      },
+      "excess_above_both": 18.688,
+      "p95_by_mode": {
+        "full": 32.443,
+        "recent": 37.051,
+        "uniform": 34.32,
+        "recent_mix_uniform": 36.707,
+        "temporal_context": 34.641
+      }
+    },
+    {
+      "cell": "cyclist-seed42-8step",
+      "scene": "cyclist",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 28.091,
+        "recent": 36.523,
+        "recent_mix_uniform": 54.26
+      },
+      "excess_above_both": 17.737,
+      "p95_by_mode": {
+        "full": 28.66,
+        "recent": 37.209,
+        "uniform": 27.826,
+        "recent_mix_uniform": 30.085,
+        "temporal_context": 25.693
+      }
+    },
+    {
+      "cell": "canal-seed123-8step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 36.21,
+        "recent": 36.181,
+        "recent_mix_uniform": 53.154
+      },
+      "excess_above_both": 16.944,
+      "p95_by_mode": {
+        "full": 48.192,
+        "recent": 59.698,
+        "uniform": 46.229,
+        "recent_mix_uniform": 45.497,
+        "temporal_context": 47.364
+      }
+    },
+    {
+      "cell": "cyclist-seed123-8step",
+      "scene": "cyclist",
+      "frame": 285,
+      "seconds": 11.875,
+      "rgb_mae": {
+        "full": 22.502,
+        "recent": 17.852,
+        "recent_mix_uniform": 38.874
+      },
+      "excess_above_both": 16.372,
+      "p95_by_mode": {
+        "full": 33.915,
+        "recent": 27.317,
+        "uniform": 36.477,
+        "recent_mix_uniform": 38.13,
+        "temporal_context": 35.24
+      }
+    },
+    {
+      "cell": "workshop-seed42-8step",
+      "scene": "workshop",
+      "frame": 203,
+      "seconds": 8.458,
+      "rgb_mae": {
+        "full": 13.28,
+        "recent": 12.879,
+        "recent_mix_uniform": 29.037
+      },
+      "excess_above_both": 15.757,
+      "p95_by_mode": {
+        "full": 33.206,
+        "recent": 26.799,
+        "uniform": 25.76,
+        "recent_mix_uniform": 27.937,
+        "temporal_context": 25.561
+      }
+    },
+    {
+      "cell": "doorway-seed2026-8step",
+      "scene": "doorway",
+      "frame": 290,
+      "seconds": 12.083,
+      "rgb_mae": {
+        "full": 9.712,
+        "recent": 3.319,
+        "recent_mix_uniform": 24.16
+      },
+      "excess_above_both": 14.448,
+      "p95_by_mode": {
+        "full": 23.215,
+        "recent": 18.49,
+        "uniform": 20.984,
+        "recent_mix_uniform": 21.032,
+        "temporal_context": 17.544
+      }
+    },
+    {
+      "cell": "puppet-seed42-8step",
+      "scene": "puppet",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 16.457,
+        "recent": 23.879,
+        "recent_mix_uniform": 38.244
+      },
+      "excess_above_both": 14.365,
+      "p95_by_mode": {
+        "full": 21.119,
+        "recent": 16.829,
+        "uniform": 21.442,
+        "recent_mix_uniform": 21.185,
+        "temporal_context": 21.287
+      }
+    },
+    {
+      "cell": "doorway-seed123-8step",
+      "scene": "doorway",
+      "frame": 202,
+      "seconds": 8.417,
+      "rgb_mae": {
+        "full": 11.858,
+        "recent": 6.109,
+        "recent_mix_uniform": 25.942
+      },
+      "excess_above_both": 14.083,
+      "p95_by_mode": {
+        "full": 21.44,
+        "recent": 19.768,
+        "uniform": 26.031,
+        "recent_mix_uniform": 20.303,
+        "temporal_context": 21.783
+      }
+    },
+    {
+      "cell": "doorway-seed42-8step",
+      "scene": "doorway",
+      "frame": 287,
+      "seconds": 11.958,
+      "rgb_mae": {
+        "full": 14.995,
+        "recent": 7.201,
+        "recent_mix_uniform": 27.147
+      },
+      "excess_above_both": 12.152,
+      "p95_by_mode": {
+        "full": 26.664,
+        "recent": 29.12,
+        "uniform": 26.378,
+        "recent_mix_uniform": 25.435,
+        "temporal_context": 25.424
+      }
+    },
+    {
+      "cell": "canal-seed2026-8step",
+      "scene": "canal",
+      "frame": 263,
+      "seconds": 10.958,
+      "rgb_mae": {
+        "full": 31.614,
+        "recent": 31.496,
+        "recent_mix_uniform": 43.739
+      },
+      "excess_above_both": 12.125,
+      "p95_by_mode": {
+        "full": 31.358,
+        "recent": 32.496,
+        "uniform": 31.432,
+        "recent_mix_uniform": 39.211,
+        "temporal_context": 40.371
+      }
+    },
+    {
+      "cell": "workshop-seed2026-8step",
+      "scene": "workshop",
+      "frame": 255,
+      "seconds": 10.625,
+      "rgb_mae": {
+        "full": 19.77,
+        "recent": 22.976,
+        "recent_mix_uniform": 34.388
+      },
+      "excess_above_both": 11.412,
+      "p95_by_mode": {
+        "full": 34.707,
+        "recent": 39.572,
+        "uniform": 25.855,
+        "recent_mix_uniform": 33.574,
+        "temporal_context": 37.435
+      }
+    },
+    {
+      "cell": "platform-seed2026-8step",
+      "scene": "platform",
+      "frame": 283,
+      "seconds": 11.792,
+      "rgb_mae": {
+        "full": 12.119,
+        "recent": 13.962,
+        "recent_mix_uniform": 25.029
+      },
+      "excess_above_both": 11.067,
+      "p95_by_mode": {
+        "full": 31.415,
+        "recent": 27.405,
+        "uniform": 21.9,
+        "recent_mix_uniform": 25.672,
+        "temporal_context": 28.853
+      }
+    },
+    {
+      "cell": "potter-seed2026-8step",
+      "scene": "potter",
+      "frame": 205,
+      "seconds": 8.542,
+      "rgb_mae": {
+        "full": 11.074,
+        "recent": 9.672,
+        "recent_mix_uniform": 21.973
+      },
+      "excess_above_both": 10.898,
+      "p95_by_mode": {
+        "full": 24.469,
+        "recent": 17.469,
+        "uniform": 21.973,
+        "recent_mix_uniform": 20.531,
+        "temporal_context": 19.598
+      }
+    },
+    {
+      "cell": "sculpture-seed42-8step",
+      "scene": "sculpture",
+      "frame": 275,
+      "seconds": 11.458,
+      "rgb_mae": {
+        "full": 24.259,
+        "recent": 17.578,
+        "recent_mix_uniform": 34.297
+      },
+      "excess_above_both": 10.038,
+      "p95_by_mode": {
+        "full": 29.31,
+        "recent": 21.639,
+        "uniform": 29.942,
+        "recent_mix_uniform": 28.732,
+        "temporal_context": 26.863
+      }
+    },
+    {
+      "cell": "bridge-seed2026-8step",
+      "scene": "bridge",
+      "frame": 279,
+      "seconds": 11.625,
+      "rgb_mae": {
+        "full": 6.053,
+        "recent": 14.825,
+        "recent_mix_uniform": 24.591
+      },
+      "excess_above_both": 9.766,
+      "p95_by_mode": {
+        "full": 26.749,
+        "recent": 28.06,
+        "uniform": 26.974,
+        "recent_mix_uniform": 27.474,
+        "temporal_context": 26.809
+      }
+    },
+    {
+      "cell": "runner-seed42-8step",
+      "scene": "runner",
+      "frame": 190,
+      "seconds": 7.917,
+      "rgb_mae": {
+        "full": 20.004,
+        "recent": 21.501,
+        "recent_mix_uniform": 30.517
+      },
+      "excess_above_both": 9.016,
+      "p95_by_mode": {
+        "full": 26.027,
+        "recent": 24.688,
+        "uniform": 22.51,
+        "recent_mix_uniform": 25.119,
+        "temporal_context": 23.738
+      }
+    },
+    {
+      "cell": "platform-seed123-8step",
+      "scene": "platform",
+      "frame": 203,
+      "seconds": 8.458,
+      "rgb_mae": {
+        "full": 21.368,
+        "recent": 26.165,
+        "recent_mix_uniform": 33.945
+      },
+      "excess_above_both": 7.78,
+      "p95_by_mode": {
+        "full": 26.215,
+        "recent": 34.294,
+        "uniform": 32.581,
+        "recent_mix_uniform": 30.771,
+        "temporal_context": 26.149
+      }
+    },
+    {
+      "cell": "market-seed123-8step",
+      "scene": "market",
+      "frame": 197,
+      "seconds": 8.208,
+      "rgb_mae": {
+        "full": 14.343,
+        "recent": 15.718,
+        "recent_mix_uniform": 23.477
+      },
+      "excess_above_both": 7.76,
+      "p95_by_mode": {
+        "full": 36.911,
+        "recent": 44.833,
+        "uniform": 37.222,
+        "recent_mix_uniform": 32.922,
+        "temporal_context": 37.466
+      }
+    },
+    {
+      "cell": "puppet-seed123-8step",
+      "scene": "puppet",
+      "frame": 290,
+      "seconds": 12.083,
+      "rgb_mae": {
+        "full": 0.524,
+        "recent": 0.806,
+        "recent_mix_uniform": 7.906
+      },
+      "excess_above_both": 7.1,
+      "p95_by_mode": {
+        "full": 25.077,
+        "recent": 25.157,
+        "uniform": 21.444,
+        "recent_mix_uniform": 20.872,
+        "temporal_context": 20.995
+      }
+    },
+    {
+      "cell": "sculpture-seed123-8step",
+      "scene": "sculpture",
+      "frame": 241,
+      "seconds": 10.042,
+      "rgb_mae": {
+        "full": 8.209,
+        "recent": 6.342,
+        "recent_mix_uniform": 15.258
+      },
+      "excess_above_both": 7.049,
+      "p95_by_mode": {
+        "full": 25.628,
+        "recent": 24.381,
+        "uniform": 31.712,
+        "recent_mix_uniform": 17.877,
+        "temporal_context": 35.746
+      }
+    },
+    {
+      "cell": "runner-seed2026-8step",
+      "scene": "runner",
+      "frame": 215,
+      "seconds": 8.958,
+      "rgb_mae": {
+        "full": 8.59,
+        "recent": 5.716,
+        "recent_mix_uniform": 15.461
+      },
+      "excess_above_both": 6.871,
+      "p95_by_mode": {
+        "full": 15.321,
+        "recent": 12.89,
+        "uniform": 17.37,
+        "recent_mix_uniform": 14.729,
+        "temporal_context": 15.744
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-8step",
+      "scene": "sculpture",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 44.154,
+        "recent": 25.894,
+        "recent_mix_uniform": 50.812
+      },
+      "excess_above_both": 6.658,
+      "p95_by_mode": {
+        "full": 29.832,
+        "recent": 27.288,
+        "uniform": 26.94,
+        "recent_mix_uniform": 28.255,
+        "temporal_context": 27.722
+      }
+    },
+    {
+      "cell": "market-seed2026-8step",
+      "scene": "market",
+      "frame": 275,
+      "seconds": 11.458,
+      "rgb_mae": {
+        "full": 20.625,
+        "recent": 19.592,
+        "recent_mix_uniform": 27.246
+      },
+      "excess_above_both": 6.621,
+      "p95_by_mode": {
+        "full": 32.742,
+        "recent": 35.602,
+        "uniform": 32.557,
+        "recent_mix_uniform": 34.304,
+        "temporal_context": 37.201
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-8step",
+      "scene": "lighthouse",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 17.558,
+        "recent": 17.669,
+        "recent_mix_uniform": 24.23
+      },
+      "excess_above_both": 6.561,
+      "p95_by_mode": {
+        "full": 10.729,
+        "recent": 12.491,
+        "uniform": 10.844,
+        "recent_mix_uniform": 11.092,
+        "temporal_context": 11.293
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-8step",
+      "scene": "lighthouse",
+      "frame": 172,
+      "seconds": 7.167,
+      "rgb_mae": {
+        "full": 4.391,
+        "recent": 5.614,
+        "recent_mix_uniform": 11.654
+      },
+      "excess_above_both": 6.04,
+      "p95_by_mode": {
+        "full": 12.515,
+        "recent": 14.977,
+        "uniform": 8.943,
+        "recent_mix_uniform": 11.829,
+        "temporal_context": 12.813
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-8step",
+      "scene": "cyclist",
+      "frame": 104,
+      "seconds": 4.333,
+      "rgb_mae": {
+        "full": 22.063,
+        "recent": 24.188,
+        "recent_mix_uniform": 28.745
+      },
+      "excess_above_both": 4.557,
+      "p95_by_mode": {
+        "full": 26.714,
+        "recent": 26.918,
+        "uniform": 27.763,
+        "recent_mix_uniform": 27.264,
+        "temporal_context": 27.372
+      }
+    },
+    {
+      "cell": "potter-seed123-8step",
+      "scene": "potter",
+      "frame": 188,
+      "seconds": 7.833,
+      "rgb_mae": {
+        "full": 5.956,
+        "recent": 4.654,
+        "recent_mix_uniform": 10.395
+      },
+      "excess_above_both": 4.438,
+      "p95_by_mode": {
+        "full": 18.323,
+        "recent": 20.012,
+        "uniform": 18.562,
+        "recent_mix_uniform": 18.307,
+        "temporal_context": 18.317
+      }
+    },
+    {
+      "cell": "canal-seed42-8step",
+      "scene": "canal",
+      "frame": 277,
+      "seconds": 11.542,
+      "rgb_mae": {
+        "full": 21.453,
+        "recent": 21.359,
+        "recent_mix_uniform": 25.72
+      },
+      "excess_above_both": 4.267,
+      "p95_by_mode": {
+        "full": 26.408,
+        "recent": 26.821,
+        "uniform": 28.5,
+        "recent_mix_uniform": 25.834,
+        "temporal_context": 27.772
+      }
+    },
+    {
+      "cell": "potter-seed42-8step",
+      "scene": "potter",
+      "frame": 202,
+      "seconds": 8.417,
+      "rgb_mae": {
+        "full": 16.369,
+        "recent": 12.717,
+        "recent_mix_uniform": 19.979
+      },
+      "excess_above_both": 3.61,
+      "p95_by_mode": {
+        "full": 25.653,
+        "recent": 25.565,
+        "uniform": 24.25,
+        "recent_mix_uniform": 24.271,
+        "temporal_context": 24.261
+      }
+    },
+    {
+      "cell": "runner-seed123-8step",
+      "scene": "runner",
+      "frame": 198,
+      "seconds": 8.25,
+      "rgb_mae": {
+        "full": 26.419,
+        "recent": 25.434,
+        "recent_mix_uniform": 29.788
+      },
+      "excess_above_both": 3.369,
+      "p95_by_mode": {
+        "full": 26.888,
+        "recent": 30.391,
+        "uniform": 25.011,
+        "recent_mix_uniform": 24.465,
+        "temporal_context": 27.383
+      }
+    },
+    {
+      "cell": "bridge-seed42-8step",
+      "scene": "bridge",
+      "frame": 198,
+      "seconds": 8.25,
+      "rgb_mae": {
+        "full": 22.004,
+        "recent": 17.624,
+        "recent_mix_uniform": 25.305
+      },
+      "excess_above_both": 3.301,
+      "p95_by_mode": {
+        "full": 30.457,
+        "recent": 30.485,
+        "uniform": 32.172,
+        "recent_mix_uniform": 29.239,
+        "temporal_context": 31.36
+      }
+    },
+    {
+      "cell": "market-seed42-8step",
+      "scene": "market",
+      "frame": 161,
+      "seconds": 6.708,
+      "rgb_mae": {
+        "full": 11.343,
+        "recent": 10.276,
+        "recent_mix_uniform": 13.707
+      },
+      "excess_above_both": 2.364,
+      "p95_by_mode": {
+        "full": 24.931,
+        "recent": 29.058,
+        "uniform": 33.01,
+        "recent_mix_uniform": 21.408,
+        "temporal_context": 25.486
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-8step",
+      "scene": "lighthouse",
+      "frame": 148,
+      "seconds": 6.167,
+      "rgb_mae": {
+        "full": 9.278,
+        "recent": 7.823,
+        "recent_mix_uniform": 11.579
+      },
+      "excess_above_both": 2.301,
+      "p95_by_mode": {
+        "full": 11.032,
+        "recent": 11.338,
+        "uniform": 10.943,
+        "recent_mix_uniform": 10.964,
+        "temporal_context": 10.924
+      }
+    },
+    {
+      "cell": "platform-seed42-8step",
+      "scene": "platform",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.312,
+        "recent": 12.371,
+        "recent_mix_uniform": 14.33
+      },
+      "excess_above_both": 1.959,
+      "p95_by_mode": {
+        "full": 17.999,
+        "recent": 20.62,
+        "uniform": 18.799,
+        "recent_mix_uniform": 18.459,
+        "temporal_context": 18.366
+      }
+    }
+  ],
+  "8step-temporal_context": [
+    {
+      "cell": "puppet-seed2026-8step",
+      "scene": "puppet",
+      "frame": 276,
+      "seconds": 11.5,
+      "rgb_mae": {
+        "full": 1.163,
+        "recent": 1.347,
+        "temporal_context": 35.968
+      },
+      "excess_above_both": 34.62,
+      "p95_by_mode": {
+        "full": 18.586,
+        "recent": 19.54,
+        "uniform": 32.159,
+        "recent_mix_uniform": 23.62,
+        "temporal_context": 32.376
+      }
+    },
+    {
+      "cell": "sculpture-seed123-8step",
+      "scene": "sculpture",
+      "frame": 257,
+      "seconds": 10.708,
+      "rgb_mae": {
+        "full": 8.908,
+        "recent": 5.971,
+        "temporal_context": 40.614
+      },
+      "excess_above_both": 31.706,
+      "p95_by_mode": {
+        "full": 25.628,
+        "recent": 24.381,
+        "uniform": 31.712,
+        "recent_mix_uniform": 17.877,
+        "temporal_context": 35.746
+      }
+    },
+    {
+      "cell": "puppet-seed42-8step",
+      "scene": "puppet",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 16.457,
+        "recent": 23.879,
+        "temporal_context": 39.394
+      },
+      "excess_above_both": 15.516,
+      "p95_by_mode": {
+        "full": 21.119,
+        "recent": 16.829,
+        "uniform": 21.442,
+        "recent_mix_uniform": 21.185,
+        "temporal_context": 21.287
+      }
+    },
+    {
+      "cell": "workshop-seed2026-8step",
+      "scene": "workshop",
+      "frame": 253,
+      "seconds": 10.542,
+      "rgb_mae": {
+        "full": 22.488,
+        "recent": 20.412,
+        "temporal_context": 37.128
+      },
+      "excess_above_both": 14.64,
+      "p95_by_mode": {
+        "full": 34.707,
+        "recent": 39.572,
+        "uniform": 25.855,
+        "recent_mix_uniform": 33.574,
+        "temporal_context": 37.435
+      }
+    },
+    {
+      "cell": "market-seed123-8step",
+      "scene": "market",
+      "frame": 199,
+      "seconds": 8.292,
+      "rgb_mae": {
+        "full": 14.84,
+        "recent": 16.382,
+        "temporal_context": 30.916
+      },
+      "excess_above_both": 14.535,
+      "p95_by_mode": {
+        "full": 36.911,
+        "recent": 44.833,
+        "uniform": 37.222,
+        "recent_mix_uniform": 32.922,
+        "temporal_context": 37.466
+      }
+    },
+    {
+      "cell": "bridge-seed123-8step",
+      "scene": "bridge",
+      "frame": 193,
+      "seconds": 8.042,
+      "rgb_mae": {
+        "full": 7.561,
+        "recent": 16.687,
+        "temporal_context": 31.075
+      },
+      "excess_above_both": 14.388,
+      "p95_by_mode": {
+        "full": 32.443,
+        "recent": 37.051,
+        "uniform": 34.32,
+        "recent_mix_uniform": 36.707,
+        "temporal_context": 34.641
+      }
+    },
+    {
+      "cell": "doorway-seed42-8step",
+      "scene": "doorway",
+      "frame": 139,
+      "seconds": 5.792,
+      "rgb_mae": {
+        "full": 22.202,
+        "recent": 11.384,
+        "temporal_context": 36.0
+      },
+      "excess_above_both": 13.798,
+      "p95_by_mode": {
+        "full": 26.664,
+        "recent": 29.12,
+        "uniform": 26.378,
+        "recent_mix_uniform": 25.435,
+        "temporal_context": 25.424
+      }
+    },
+    {
+      "cell": "market-seed2026-8step",
+      "scene": "market",
+      "frame": 261,
+      "seconds": 10.875,
+      "rgb_mae": {
+        "full": 24.758,
+        "recent": 25.082,
+        "temporal_context": 38.51
+      },
+      "excess_above_both": 13.428,
+      "p95_by_mode": {
+        "full": 32.742,
+        "recent": 35.602,
+        "uniform": 32.557,
+        "recent_mix_uniform": 34.304,
+        "temporal_context": 37.201
+      }
+    },
+    {
+      "cell": "canal-seed123-8step",
+      "scene": "canal",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 36.21,
+        "recent": 36.181,
+        "temporal_context": 48.956
+      },
+      "excess_above_both": 12.746,
+      "p95_by_mode": {
+        "full": 48.192,
+        "recent": 59.698,
+        "uniform": 46.229,
+        "recent_mix_uniform": 45.497,
+        "temporal_context": 47.364
+      }
+    },
+    {
+      "cell": "cyclist-seed123-8step",
+      "scene": "cyclist",
+      "frame": 264,
+      "seconds": 11.0,
+      "rgb_mae": {
+        "full": 22.967,
+        "recent": 23.57,
+        "temporal_context": 35.212
+      },
+      "excess_above_both": 11.641,
+      "p95_by_mode": {
+        "full": 33.915,
+        "recent": 27.317,
+        "uniform": 36.477,
+        "recent_mix_uniform": 38.13,
+        "temporal_context": 35.24
+      }
+    },
+    {
+      "cell": "sculpture-seed42-8step",
+      "scene": "sculpture",
+      "frame": 263,
+      "seconds": 10.958,
+      "rgb_mae": {
+        "full": 23.708,
+        "recent": 15.865,
+        "temporal_context": 34.868
+      },
+      "excess_above_both": 11.16,
+      "p95_by_mode": {
+        "full": 29.31,
+        "recent": 21.639,
+        "uniform": 29.942,
+        "recent_mix_uniform": 28.732,
+        "temporal_context": 26.863
+      }
+    },
+    {
+      "cell": "canal-seed2026-8step",
+      "scene": "canal",
+      "frame": 277,
+      "seconds": 11.542,
+      "rgb_mae": {
+        "full": 29.992,
+        "recent": 29.301,
+        "temporal_context": 40.989
+      },
+      "excess_above_both": 10.996,
+      "p95_by_mode": {
+        "full": 31.358,
+        "recent": 32.496,
+        "uniform": 31.432,
+        "recent_mix_uniform": 39.211,
+        "temporal_context": 40.371
+      }
+    },
+    {
+      "cell": "canal-seed42-8step",
+      "scene": "canal",
+      "frame": 230,
+      "seconds": 9.583,
+      "rgb_mae": {
+        "full": 21.745,
+        "recent": 19.483,
+        "temporal_context": 32.139
+      },
+      "excess_above_both": 10.394,
+      "p95_by_mode": {
+        "full": 26.408,
+        "recent": 26.821,
+        "uniform": 28.5,
+        "recent_mix_uniform": 25.834,
+        "temporal_context": 27.772
+      }
+    },
+    {
+      "cell": "workshop-seed42-8step",
+      "scene": "workshop",
+      "frame": 199,
+      "seconds": 8.292,
+      "rgb_mae": {
+        "full": 11.893,
+        "recent": 11.743,
+        "temporal_context": 21.716
+      },
+      "excess_above_both": 9.823,
+      "p95_by_mode": {
+        "full": 33.206,
+        "recent": 26.799,
+        "uniform": 25.76,
+        "recent_mix_uniform": 27.937,
+        "temporal_context": 25.561
+      }
+    },
+    {
+      "cell": "workshop-seed123-8step",
+      "scene": "workshop",
+      "frame": 251,
+      "seconds": 10.458,
+      "rgb_mae": {
+        "full": 15.993,
+        "recent": 15.226,
+        "temporal_context": 25.266
+      },
+      "excess_above_both": 9.273,
+      "p95_by_mode": {
+        "full": 30.859,
+        "recent": 39.542,
+        "uniform": 33.591,
+        "recent_mix_uniform": 36.337,
+        "temporal_context": 33.508
+      }
+    },
+    {
+      "cell": "doorway-seed123-8step",
+      "scene": "doorway",
+      "frame": 200,
+      "seconds": 8.333,
+      "rgb_mae": {
+        "full": 8.54,
+        "recent": 4.089,
+        "temporal_context": 17.367
+      },
+      "excess_above_both": 8.827,
+      "p95_by_mode": {
+        "full": 21.44,
+        "recent": 19.768,
+        "uniform": 26.031,
+        "recent_mix_uniform": 20.303,
+        "temporal_context": 21.783
+      }
+    },
+    {
+      "cell": "runner-seed123-8step",
+      "scene": "runner",
+      "frame": 157,
+      "seconds": 6.542,
+      "rgb_mae": {
+        "full": 18.95,
+        "recent": 21.804,
+        "temporal_context": 29.8
+      },
+      "excess_above_both": 7.996,
+      "p95_by_mode": {
+        "full": 26.888,
+        "recent": 30.391,
+        "uniform": 25.011,
+        "recent_mix_uniform": 24.465,
+        "temporal_context": 27.383
+      }
+    },
+    {
+      "cell": "sculpture-seed2026-8step",
+      "scene": "sculpture",
+      "frame": 230,
+      "seconds": 9.583,
+      "rgb_mae": {
+        "full": 26.653,
+        "recent": 23.163,
+        "temporal_context": 34.399
+      },
+      "excess_above_both": 7.746,
+      "p95_by_mode": {
+        "full": 29.832,
+        "recent": 27.288,
+        "uniform": 26.94,
+        "recent_mix_uniform": 28.255,
+        "temporal_context": 27.722
+      }
+    },
+    {
+      "cell": "platform-seed2026-8step",
+      "scene": "platform",
+      "frame": 147,
+      "seconds": 6.125,
+      "rgb_mae": {
+        "full": 22.237,
+        "recent": 26.699,
+        "temporal_context": 34.36
+      },
+      "excess_above_both": 7.661,
+      "p95_by_mode": {
+        "full": 31.415,
+        "recent": 27.405,
+        "uniform": 21.9,
+        "recent_mix_uniform": 25.672,
+        "temporal_context": 28.853
+      }
+    },
+    {
+      "cell": "doorway-seed2026-8step",
+      "scene": "doorway",
+      "frame": 136,
+      "seconds": 5.667,
+      "rgb_mae": {
+        "full": 12.221,
+        "recent": 11.452,
+        "temporal_context": 19.673
+      },
+      "excess_above_both": 7.451,
+      "p95_by_mode": {
+        "full": 23.215,
+        "recent": 18.49,
+        "uniform": 20.984,
+        "recent_mix_uniform": 21.032,
+        "temporal_context": 17.544
+      }
+    },
+    {
+      "cell": "potter-seed2026-8step",
+      "scene": "potter",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 36.828,
+        "recent": 25.994,
+        "temporal_context": 44.082
+      },
+      "excess_above_both": 7.254,
+      "p95_by_mode": {
+        "full": 24.469,
+        "recent": 17.469,
+        "uniform": 21.973,
+        "recent_mix_uniform": 20.531,
+        "temporal_context": 19.598
+      }
+    },
+    {
+      "cell": "bridge-seed2026-8step",
+      "scene": "bridge",
+      "frame": 263,
+      "seconds": 10.958,
+      "rgb_mae": {
+        "full": 17.735,
+        "recent": 18.826,
+        "temporal_context": 26.048
+      },
+      "excess_above_both": 7.222,
+      "p95_by_mode": {
+        "full": 26.749,
+        "recent": 28.06,
+        "uniform": 26.974,
+        "recent_mix_uniform": 27.474,
+        "temporal_context": 26.809
+      }
+    },
+    {
+      "cell": "runner-seed42-8step",
+      "scene": "runner",
+      "frame": 248,
+      "seconds": 10.333,
+      "rgb_mae": {
+        "full": 18.449,
+        "recent": 19.488,
+        "temporal_context": 26.651
+      },
+      "excess_above_both": 7.164,
+      "p95_by_mode": {
+        "full": 26.027,
+        "recent": 24.688,
+        "uniform": 22.51,
+        "recent_mix_uniform": 25.119,
+        "temporal_context": 23.738
+      }
+    },
+    {
+      "cell": "bridge-seed42-8step",
+      "scene": "bridge",
+      "frame": 202,
+      "seconds": 8.417,
+      "rgb_mae": {
+        "full": 26.205,
+        "recent": 30.561,
+        "temporal_context": 36.644
+      },
+      "excess_above_both": 6.083,
+      "p95_by_mode": {
+        "full": 30.457,
+        "recent": 30.485,
+        "uniform": 32.172,
+        "recent_mix_uniform": 29.239,
+        "temporal_context": 31.36
+      }
+    },
+    {
+      "cell": "runner-seed2026-8step",
+      "scene": "runner",
+      "frame": 245,
+      "seconds": 10.208,
+      "rgb_mae": {
+        "full": 28.128,
+        "recent": 25.676,
+        "temporal_context": 33.962
+      },
+      "excess_above_both": 5.833,
+      "p95_by_mode": {
+        "full": 15.321,
+        "recent": 12.89,
+        "uniform": 17.37,
+        "recent_mix_uniform": 14.729,
+        "temporal_context": 15.744
+      }
+    },
+    {
+      "cell": "cyclist-seed2026-8step",
+      "scene": "cyclist",
+      "frame": 178,
+      "seconds": 7.417,
+      "rgb_mae": {
+        "full": 13.451,
+        "recent": 13.022,
+        "temporal_context": 18.971
+      },
+      "excess_above_both": 5.52,
+      "p95_by_mode": {
+        "full": 26.714,
+        "recent": 26.918,
+        "uniform": 27.763,
+        "recent_mix_uniform": 27.264,
+        "temporal_context": 27.372
+      }
+    },
+    {
+      "cell": "cyclist-seed42-8step",
+      "scene": "cyclist",
+      "frame": 204,
+      "seconds": 8.5,
+      "rgb_mae": {
+        "full": 30.264,
+        "recent": 30.341,
+        "temporal_context": 35.827
+      },
+      "excess_above_both": 5.486,
+      "p95_by_mode": {
+        "full": 28.66,
+        "recent": 37.209,
+        "uniform": 27.826,
+        "recent_mix_uniform": 30.085,
+        "temporal_context": 25.693
+      }
+    },
+    {
+      "cell": "puppet-seed123-8step",
+      "scene": "puppet",
+      "frame": 290,
+      "seconds": 12.083,
+      "rgb_mae": {
+        "full": 0.524,
+        "recent": 0.806,
+        "temporal_context": 5.723
+      },
+      "excess_above_both": 4.917,
+      "p95_by_mode": {
+        "full": 25.077,
+        "recent": 25.157,
+        "uniform": 21.444,
+        "recent_mix_uniform": 20.872,
+        "temporal_context": 20.995
+      }
+    },
+    {
+      "cell": "potter-seed123-8step",
+      "scene": "potter",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.033,
+        "recent": 10.355,
+        "temporal_context": 14.972
+      },
+      "excess_above_both": 3.939,
+      "p95_by_mode": {
+        "full": 18.323,
+        "recent": 20.012,
+        "uniform": 18.562,
+        "recent_mix_uniform": 18.307,
+        "temporal_context": 18.317
+      }
+    },
+    {
+      "cell": "potter-seed42-8step",
+      "scene": "potter",
+      "frame": 204,
+      "seconds": 8.5,
+      "rgb_mae": {
+        "full": 18.179,
+        "recent": 13.59,
+        "temporal_context": 21.909
+      },
+      "excess_above_both": 3.73,
+      "p95_by_mode": {
+        "full": 25.653,
+        "recent": 25.565,
+        "uniform": 24.25,
+        "recent_mix_uniform": 24.271,
+        "temporal_context": 24.261
+      }
+    },
+    {
+      "cell": "market-seed42-8step",
+      "scene": "market",
+      "frame": 233,
+      "seconds": 9.708,
+      "rgb_mae": {
+        "full": 12.312,
+        "recent": 20.797,
+        "temporal_context": 24.104
+      },
+      "excess_above_both": 3.307,
+      "p95_by_mode": {
+        "full": 24.931,
+        "recent": 29.058,
+        "uniform": 33.01,
+        "recent_mix_uniform": 21.408,
+        "temporal_context": 25.486
+      }
+    },
+    {
+      "cell": "lighthouse-seed42-8step",
+      "scene": "lighthouse",
+      "frame": 228,
+      "seconds": 9.5,
+      "rgb_mae": {
+        "full": 9.529,
+        "recent": 6.698,
+        "temporal_context": 12.811
+      },
+      "excess_above_both": 3.282,
+      "p95_by_mode": {
+        "full": 12.515,
+        "recent": 14.977,
+        "uniform": 8.943,
+        "recent_mix_uniform": 11.829,
+        "temporal_context": 12.813
+      }
+    },
+    {
+      "cell": "platform-seed42-8step",
+      "scene": "platform",
+      "frame": 196,
+      "seconds": 8.167,
+      "rgb_mae": {
+        "full": 11.312,
+        "recent": 12.371,
+        "temporal_context": 14.871
+      },
+      "excess_above_both": 2.5,
+      "p95_by_mode": {
+        "full": 17.999,
+        "recent": 20.62,
+        "uniform": 18.799,
+        "recent_mix_uniform": 18.459,
+        "temporal_context": 18.366
+      }
+    },
+    {
+      "cell": "lighthouse-seed2026-8step",
+      "scene": "lighthouse",
+      "frame": 220,
+      "seconds": 9.167,
+      "rgb_mae": {
+        "full": 10.925,
+        "recent": 10.97,
+        "temporal_context": 13.432
+      },
+      "excess_above_both": 2.462,
+      "p95_by_mode": {
+        "full": 10.729,
+        "recent": 12.491,
+        "uniform": 10.844,
+        "recent_mix_uniform": 11.092,
+        "temporal_context": 11.293
+      }
+    },
+    {
+      "cell": "platform-seed123-8step",
+      "scene": "platform",
+      "frame": 269,
+      "seconds": 11.208,
+      "rgb_mae": {
+        "full": 15.348,
+        "recent": 15.395,
+        "temporal_context": 17.667
+      },
+      "excess_above_both": 2.271,
+      "p95_by_mode": {
+        "full": 26.215,
+        "recent": 34.294,
+        "uniform": 32.581,
+        "recent_mix_uniform": 30.771,
+        "temporal_context": 26.149
+      }
+    },
+    {
+      "cell": "lighthouse-seed123-8step",
+      "scene": "lighthouse",
+      "frame": 148,
+      "seconds": 6.167,
+      "rgb_mae": {
+        "full": 9.278,
+        "recent": 7.823,
+        "temporal_context": 11.152
+      },
+      "excess_above_both": 1.874,
+      "p95_by_mode": {
+        "full": 11.032,
+        "recent": 11.338,
+        "uniform": 10.943,
+        "recent_mix_uniform": 10.964,
+        "temporal_context": 10.924
+      }
+    }
+  ]
+}
