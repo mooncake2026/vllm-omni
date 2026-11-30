@@ -1,0 +1,201 @@
+{
+  "private_pair_identities_verified": true,
+  "physical_pair_labels": [
+    "pairA",
+    "pairB",
+    "pairC"
+  ],
+  "pair_count": 3,
+  "hardware_groups": [
+    {
+      "sp_size": 2,
+      "label": "pairA"
+    },
+    {
+      "sp_size": 2,
+      "label": "pairB"
+    },
+    {
+      "sp_size": 2,
+      "label": "pairC"
+    },
+    {
+      "sp_size": 4,
+      "label": "quadAB"
+    }
+  ],
+  "physical_device_count": 6,
+  "verified_sequential_cross_sp_reuse": true,
+  "records": [
+    {
+      "pair_label": "pairA",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 10,
+      "seeds": [
+        42
+      ],
+      "complete": true,
+      "redacted_record_sha256": "8ab7f6b76442e558243eafc18a3db428817bc5467ebac03fcbe0805ec7869327"
+    },
+    {
+      "pair_label": "pairB",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 10,
+      "seeds": [
+        123
+      ],
+      "complete": true,
+      "redacted_record_sha256": "119654ab470c49af782f4b7fe1c12edd05787ce78a67c7599558e59b0c8d3b7f"
+    },
+    {
+      "pair_label": "pairC",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 10,
+      "seeds": [
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "cdf32d8d7037656d8a7fd98fe61a3db4b8d718870c71ca67052578e2962d1826"
+    },
+    {
+      "pair_label": "pairA",
+      "sp_size": 2,
+      "steps": 8,
+      "ticks": 10,
+      "seeds": [
+        42
+      ],
+      "complete": true,
+      "redacted_record_sha256": "30fbf1c323f1fb751f60d53e5953bfc5470e924ac2b31f940b793f2d76335a75"
+    },
+    {
+      "pair_label": "pairB",
+      "sp_size": 2,
+      "steps": 8,
+      "ticks": 10,
+      "seeds": [
+        123
+      ],
+      "complete": true,
+      "redacted_record_sha256": "7d5d98ed7ba1ad52a049396f2764a81c9d2595fd9921374403971f33b0779552"
+    },
+    {
+      "pair_label": "pairC",
+      "sp_size": 2,
+      "steps": 8,
+      "ticks": 10,
+      "seeds": [
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "88560dae5bd6b2b97d5d67a9e7bb6133d1666f1d68f5d3d9b5686e1928b16cdd"
+    },
+    {
+      "pair_label": "pairA",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 11,
+      "seeds": [
+        42
+      ],
+      "complete": true,
+      "redacted_record_sha256": "43dcf890a4695bc13c057a6f42c03d4fe1121c9cd089743ff14dbcdb4300d568"
+    },
+    {
+      "pair_label": "pairB",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 11,
+      "seeds": [
+        123
+      ],
+      "complete": true,
+      "redacted_record_sha256": "1c3f1f17ad6c92eb544aa96b0ca573d63a40388ec2f09f7bfc5b6eeac297bedb"
+    },
+    {
+      "pair_label": "pairC",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 11,
+      "seeds": [
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "ca2776cfb2d7bdf13d9dafc840c0245fdf91ecc3b5b744a26c1a5a6188cd6241"
+    },
+    {
+      "pair_label": "quadAB",
+      "sp_size": 4,
+      "steps": 4,
+      "ticks": 20,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "c5c24319c344068e8ed2f1628f38768c931aecd5bb8be7bbd2da236f4dcabe16"
+    },
+    {
+      "pair_label": "quadAB",
+      "sp_size": 4,
+      "steps": 8,
+      "ticks": 20,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "54ab4d94c4213a5fcbfe946203cafc56a961bbd2866bda76979337821c27067e"
+    },
+    {
+      "pair_label": "pairA",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 60,
+      "seeds": [
+        42
+      ],
+      "complete": true,
+      "redacted_record_sha256": "4a502ebe92dcdeb5121a653ed4edb2eb5ca4eb7f484c16918e81a4391debb166"
+    },
+    {
+      "pair_label": "pairB",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 60,
+      "seeds": [
+        123
+      ],
+      "complete": true,
+      "redacted_record_sha256": "4a357f6b04718476ea14ee0dd141ff484a68c5fca633c935286e38ae69c2cd2e"
+    },
+    {
+      "pair_label": "pairC",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 60,
+      "seeds": [
+        2026
+      ],
+      "complete": true,
+      "redacted_record_sha256": "e849fe340f492cd8fd0589a1343ca11fe2abaff1b0bc68cb4adb48ff21e3244f"
+    },
+    {
+      "pair_label": "pairA",
+      "sp_size": 2,
+      "steps": 4,
+      "ticks": 60,
+      "seeds": [
+        42
+      ],
+      "complete": false,
+      "redacted_record_sha256": "5dd380945f2d54006cf7b624f7a2cf1415fa0370af1a808cb70d6b5774b3a01f"
+    }
+  ],
+  "method": "Each SP group has one distinct device ID per rank and a stable ordered mapping. Overlapping device assignments across SP sizes are accepted only in disjoint job intervals. Private IDs and job times were checked using original measurements. Public records omit these IDs. Each public record remains individually auditable. Its reference digest is canonical sorted-key compact UTF-8 JSON, excluding only environment.gpus[*].uuid and environment.gpus[*].device_label."
+}
