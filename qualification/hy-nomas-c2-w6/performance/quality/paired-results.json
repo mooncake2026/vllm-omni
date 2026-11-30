@@ -1,0 +1,159 @@
+{
+  "4": {
+    "visibility": {
+      "screened_cells": 12,
+      "common_absence_cells": [
+        "bridge-seed123-4step",
+        "bridge-seed2026-4step",
+        "sculpture-seed123-4step",
+        "sculpture-seed2026-4step"
+      ],
+      "clear_returns": {
+        "full": 2,
+        "recent": 0,
+        "uniform": 2,
+        "recent_mix_uniform": 2,
+        "temporal_context": 2
+      }
+    },
+    "motion": {
+      "eligible_boundaries_per_policy": 174,
+      "flags": {
+        "full": 67,
+        "recent": 67,
+        "uniform": 75,
+        "recent_mix_uniform": 61,
+        "temporal_context": 54
+      },
+      "scene_weighted_contrasts": {
+        "uniform": {
+          "full": {
+            "difference_pp": 4.07,
+            "pointwise_95pct_pp": [
+              -0.74,
+              8.89
+            ]
+          },
+          "recent": {
+            "difference_pp": 4.44,
+            "pointwise_95pct_pp": [
+              0.0,
+              10.0
+            ]
+          }
+        },
+        "recent_mix_uniform": {
+          "full": {
+            "difference_pp": -3.33,
+            "pointwise_95pct_pp": [
+              -10.0,
+              3.33
+            ]
+          },
+          "recent": {
+            "difference_pp": -2.96,
+            "pointwise_95pct_pp": [
+              -9.07,
+              3.15
+            ]
+          }
+        },
+        "temporal_context": {
+          "full": {
+            "difference_pp": -7.96,
+            "pointwise_95pct_pp": [
+              -12.96,
+              -3.15
+            ]
+          },
+          "recent": {
+            "difference_pp": -7.59,
+            "pointwise_95pct_pp": [
+              -11.67,
+              -4.44
+            ]
+          }
+        }
+      }
+    }
+  },
+  "8": {
+    "visibility": {
+      "screened_cells": 12,
+      "common_absence_cells": [
+        "bridge-seed123-8step",
+        "bridge-seed2026-8step",
+        "sculpture-seed123-8step",
+        "sculpture-seed2026-8step",
+        "sculpture-seed42-8step"
+      ],
+      "clear_returns": {
+        "full": 3,
+        "recent": 0,
+        "uniform": 5,
+        "recent_mix_uniform": 2,
+        "temporal_context": 5
+      }
+    },
+    "motion": {
+      "eligible_boundaries_per_policy": 174,
+      "flags": {
+        "full": 82,
+        "recent": 86,
+        "uniform": 84,
+        "recent_mix_uniform": 87,
+        "temporal_context": 94
+      },
+      "scene_weighted_contrasts": {
+        "uniform": {
+          "full": {
+            "difference_pp": 2.22,
+            "pointwise_95pct_pp": [
+              -7.78,
+              11.11
+            ]
+          },
+          "recent": {
+            "difference_pp": -0.74,
+            "pointwise_95pct_pp": [
+              -9.63,
+              7.78
+            ]
+          }
+        },
+        "recent_mix_uniform": {
+          "full": {
+            "difference_pp": 3.15,
+            "pointwise_95pct_pp": [
+              -2.22,
+              9.07
+            ]
+          },
+          "recent": {
+            "difference_pp": 0.19,
+            "pointwise_95pct_pp": [
+              -5.56,
+              6.11
+            ]
+          }
+        },
+        "temporal_context": {
+          "full": {
+            "difference_pp": 7.04,
+            "pointwise_95pct_pp": [
+              3.15,
+              10.56
+            ]
+          },
+          "recent": {
+            "difference_pp": 4.07,
+            "pointwise_95pct_pp": [
+              -3.52,
+              11.67
+            ]
+          }
+        }
+      }
+    }
+  }
+}
